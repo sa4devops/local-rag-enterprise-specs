@@ -2644,3 +2644,63 @@ DOES_NOT_SATISFY_ADR-0033 §10(c)
 3. لا يرقّي عقداً ولا القاموس كله ولا `ui/UI_DESIGN_SYSTEM.md`.
 4. لا يبدأ `UI-5` ولا الترحيل، ولا يحسم `N05` ولا `RV22-04` ولا `RV22-05` ولا `OD-P3-3`.
 5. **الحالة الحاكمة بلا مساس:** `R3` **`ACTIVE — SPECIFICATION ONLY`** · `R4`/`R5` **`NOT_ACTIVATED`** · `FP-0001` **`BLOCKED`** · `OD-FP-0001-FREEZE` **`ACTIVE`** · 51 شاشة · 25 بطاقة · 5 `Candidate` · 0 `Approved`. ولا معيار إتاحة أُعلن اجتيازه.
+
+### (ح) السجل الحاكم السابق للدمج — PR #25 (‏`ADR-0033` بند 10-(ز) وبند 12 · `methodology/agent-execution-model.md` §18.2-8)
+
+> أُضيف في الالتزام الثاني المخطَّط بعد قراءة رقم الطلب من GitHub، وليس تصحيحاً. **وهو سجل PR #25 وحده**: لا يرث من طلب سابق تفويضاً ولا مراجعة ولا نتيجة.
+
+```text
+Authorization Principal       = Owner (SA)
+Owner Order Reference         = AQLORA-R3-UI4-20261229 — Owner order to execute UI-4 only
+                                (specification only, L1, one draft PR, no merge, no Ready)
+Owner Decision Date           = 2026-12-29 (Asia/Dubai)
+Supplementary Owner Decision  = 2026-12-29 (Asia/Dubai): one row and the version line in
+                                traceability/TRACEABILITY_MATRIX.md, given in the session
+Repository                    = sa4devops/local-rag-enterprise-specs
+PR                            = #25 (Draft)
+Source Branch                 = claude/loving-tesla-4i4a80
+Target Branch                 = main
+Base SHA                      = 2682faa635179d74869a9cee640c46aabf5e1886
+Predecessor Merge             = PR #24
+Commit Model                  = 2 planned commits: content, then this record;
+                                no amend, rebase, squash or force-push
+Permitted Scope               = decisions/adr/ADR-0039-ui-rendering-and-authoring.md (new)
+                                decisions/adr/README.md            (header; row ADR-0039)
+                                contracts/enums/ENUMS_DICTIONARY.md (header; two rows)
+                                decisions/open-decisions.md        (header; section OD-R3-UI-4)
+                                handoff/handoff.md                 (resume pointer; entry H-0043)
+                                INDEX.md                           (header; affected rows; total)
+                                traceability/TRACEABILITY_MATRIX.md (version line; row ADR-0039)
+Required Review Actor         = Independent reviewer/session that did not author this
+                                batch and did not push commits to this branch
+Required Review Result        = APPROVE on the final head, compared against main
+Authorized Execution Actor    = Owner-Authorized Independent Merge Agent
+                                (third session: not author and not reviewer),
+                                only after a later, separate Owner merge order
+Expected Technical Credential = GitHub token for account sa4devops used by the agent environment
+Credential Statement          = The technical account sa4devops is NOT evidence of manual Owner execution
+Merge Method                  = merge commit
+Gates                         = NOT ASSUMED PASSED — no software gates exist in this repository
+Mergeability At Record Time   = NOT AUTHORIZED — Draft; no independent review; no Owner merge order
+Pending Merge SHA — assigned automatically by Git
+```
+
+**نصّ رسالة Merge Commit المتوقَّع — مثبَّتٌ حرفياً:**
+
+```text
+Merge PR #25 — R3 — UI-4 — Rendering topology, authoring origin and provenance
+
+Governance record: OD-R3-UI-4 · ADR-0039 · H-0043
+Executed by Owner-Authorized Independent Merge Agent.
+Technical account sa4devops is not evidence of manual Owner execution.
+```
+
+**قواعد المطابقة** كما في السجلات السابقة: تُقارن بعد توحيد نهايات الأسطر إلى `LF` وحذف المسافات الطرفية والأسطر الفارغة الزائدة في البداية والنهاية، ولا يُسمح باختلاف كلمة ولا ترتيب سطر. واختلافٌ بعد التطبيع ⇒ `MERGE RECEIPT MISMATCH` ⇒ لا دمج.
+
+**الرأس النهائي لا يُثبَّت في أي ملف**: يُؤخذ من مخرج المراجعة المستقلة ومن الأب الثاني للـMerge Commit (‏`ADR-0033` بند 11 وبند 12-(ج)). **وتفويض الدمج غير ممنوح بهذا الأمر**، ويصدر بأمر مالك مستقل يثبّت رقم الطلب والرأس المتوقَّع والقاعدة. ولا تحديث مستودعياً بعد الدمج.
+
+```text
+SELF_REVIEW_ONLY
+NOT_INDEPENDENT_REVIEW
+DOES_NOT_SATISFY_ADR-0033 §10(c)
+```
