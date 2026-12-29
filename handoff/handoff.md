@@ -1490,3 +1490,62 @@ DOES_NOT_SATISFY_ADR-0033 §10(c)
 - **next step:** مراجعة مستقلة للرأس النهائي ⇒ `APPROVE` ⇒ أمر مالك منفصل بشأن الدمج ⇒ وكيل دمج ثالث مستقل. **والعمل الحاكم التالي بعد النفاذ: ترحيل العقود الخمسة بأمر مستقل** (`UI4-T01`..`UI4-T03` و`UI5-T01`)، ومعه `RV23-04` و`N12` بمواعيدهما
 - **do not touch:** `H-0043` وما قبله · العقود الخمسة قبل أمر ترحيلها · `ADR-0039` والقاموس · `constitution.md` · `AUTHORITY.md` · `methodology/**` · `catalogs/**` · `phases/**` · مستودعا المنصة و`aql` · شروط التجميد و`FP-0001`
 - **notes for next agent:** ابدأ بـ§9.1 من نموذج الوكلاء. ثم اقرأ `OD-R3-UI-5` §(ز) و§(ح) و§(ط): فيها ما ينتظر الترحيل لكل بند من البنود الاثنين والثلاثين. والاختبار الورقي فيه وصف لنصوص العقود لا إسناد. ولا تنسخ قيم التعدادين خارج القاموس، ولا تضف حقلاً إلى `surfaces[]`: إعلان §3.4 جدول في نثر العقد
+
+**السجل الحاكم السابق للدمج — PR #26** (‏`ADR-0033` بند 10-(ز) وبند 12 · `methodology/agent-execution-model.md` §18.2-8)
+
+> أُضيف في الالتزام الثاني المخطَّط بعد قراءة رقم الطلب من GitHub، وليس تصحيحاً. والنص نفسه مثبَّت في `decisions/open-decisions.md` → `OD-R3-UI-5` §(ك). **وهو سجل PR #26 وحده.**
+
+- **actual PR number:** **`#26`** (Draft، قاعدته `main`، وفرعه `claude/elegant-bell-bk3bs3`) — مُلتقَط من GitHub. والدفعة التزامان مخطَّطان: المحتوى ثم هذا السجل. ولا موافقة سُجّلت ولا دمج وقع
+
+```text
+Authorization Principal       = Owner (SA)
+Owner Order Reference         = AQLORA-R3-UI5-20261230 — OWNER EXECUTION ORDER — AQLORA R3 UI-5
+                                (specification only, L1, one draft PR, no merge, no Ready)
+Owner Decision Date           = 2026-12-30 (Asia/Dubai)
+Repository                    = sa4devops/local-rag-enterprise-specs
+PR                            = #26 (Draft)
+Source Branch                 = claude/elegant-bell-bk3bs3
+Target Branch                 = main
+Base SHA                      = 2a90e5e29229939926065cb98c894fc6d95b9aae
+Predecessor Merge             = PR #25
+Commit Model                  = 2 planned commits: content, then this record;
+                                no amend, rebase, squash or force-push
+Permitted Scope               = decisions/adr/ADR-0040-ui-rendering-enforcement-and-evidence.md (new)
+                                decisions/adr/README.md             (header; row ADR-0040)
+                                contracts/screens/SCREEN_CONTRACT_TEMPLATE.md (template update per the order)
+                                ui/UI_DESIGN_SYSTEM.md              (required-evidence field of §9.2; version data)
+                                decisions/open-decisions.md         (header; section OD-R3-UI-5)
+                                traceability/TRACEABILITY_MATRIX.md (version line; row ADR-0040)
+                                handoff/handoff.md                  (resume pointer; entry H-0044)
+                                INDEX.md                            (header; affected rows; total)
+Required Review Actor         = Independent reviewer/session that did not author this
+                                batch and did not push commits to this branch
+Required Review Result        = APPROVE on the final head, compared against main
+Authorized Execution Actor    = Owner-Authorized Independent Merge Agent
+                                (third session: not author and not reviewer),
+                                only after a later, separate Owner merge order
+Expected Technical Credential = GitHub token for account sa4devops used by the agent environment
+Credential Statement          = The technical account sa4devops is NOT evidence of manual Owner execution
+Merge Method                  = merge commit
+Gates                         = NOT ASSUMED PASSED — no software gates exist in this repository
+Mergeability At Record Time   = NOT AUTHORIZED — Draft; no independent review; no Owner merge order
+Pending Merge SHA — assigned automatically by Git
+```
+
+**نصّ رسالة Merge Commit المتوقَّع — مثبَّتٌ حرفياً:**
+
+```text
+Merge PR #26 — R3 — UI-5 — Rendering enforcement and evidence, screen contract template 1.3
+
+Governance record: OD-R3-UI-5 · ADR-0040 · H-0044
+Executed by Owner-Authorized Independent Merge Agent.
+Technical account sa4devops is not evidence of manual Owner execution.
+```
+
+قواعد المطابقة في `OD-R3-UI-5` §(ك). والرأس النهائي لا يُثبَّت في أي ملف. وتفويض الدمج غير ممنوح بهذا الأمر.
+
+```text
+SELF_REVIEW_ONLY
+NOT_INDEPENDENT_REVIEW
+DOES_NOT_SATISFY_ADR-0033 §10(c)
+```
