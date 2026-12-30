@@ -1,6 +1,6 @@
 # TRACEABILITY_MATRIX.md — مصفوفة التتبع (بذرة G1)
 
-> **Version:** 0.1 — Seed/Proposed · (Δ R1-C 2026-07-22: +ADR-0038 + دفعة R1-C) · (Δ R3/UI-4 2026-12-29: +ADR-0039) · **Date:** 2026-07-19 · **الموضع:** `traceability/TRACEABILITY_MATRIX.md`
+> **Version:** 0.1 — Seed/Proposed · (Δ R1-C 2026-07-22: +ADR-0038 + دفعة R1-C) · (Δ R3/UI-4 2026-12-29: +ADR-0039) · (Δ R3/UI-5 2026-12-30: +ADR-0040) · **Date:** 2026-07-19 · **الموضع:** `traceability/TRACEABILITY_MATRIX.md`
 > **Authority:** طبقة System Knowledge — كل أصل حاكم جديد/مرقّى له صف: (الأصل · نوعه · القرار الأم · من يستهلكه · حالته). مصدر تأليف لخط توليد الوثائق؛ يُحدَّث بقاعدة write-back (‏EC-10).
 
 | الأصل | النوع | القرار/الأمر الأم | المستهلك الأول | الحالة |
@@ -33,6 +33,7 @@
 | `decisions/adr/ADR-0038-system-wide-administration-boundary.md` | قرار معماري | قرار المالك 2026-07-22 — حدّ الإدارة الشاملة | العقود · ‏P4 · شاشات الإدارة | Accepted — R1-C 2026-07-22 (authorized by main merge 8d14d36a53ebbaab2e443b34bcbb5da4c13d9e16; effective upon promotion merge) |
 | دفعة R1-C (حدّ الإدارة الشاملة — 10 مسارات) | دفعة توثيقية | قرار المالك 2026-07-22 — توضيح حدّ ADR-0037 | المستودع المنشور · المؤشر الحاكم | ضمن الدفعة |
 | `decisions/adr/ADR-0039-ui-rendering-and-authoring.md` | قرار معماري | قرار المالك 2026-12-29 — `OD-R3-UI-4` | القاموس · `UI-5` · عقود الشاشات عند ترحيلها | Accepted — EFFECTIVE UPON AUTHORIZED MERGE |
+| `decisions/adr/ADR-0040-ui-rendering-enforcement-and-evidence.md` | قرار معماري | قرار المالك 2026-12-30 — `OD-R3-UI-5` | قالب عقد الشاشة (§3.4 · §7-أ · §8) · نظام التصميم §9.2 · عقود الشاشات عند ترحيلها · بوابات التنفيذ | Accepted — EFFECTIVE UPON AUTHORIZED MERGE |
 
 
 **Related:** `../decisions/adr/ADR-0035-contracts-layer-single-source.md` · `../INDEX.md` · `../methodology/agent-execution-model.md` (§16)
