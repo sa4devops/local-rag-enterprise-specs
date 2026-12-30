@@ -1593,3 +1593,65 @@ DOES_NOT_SATISFY_ADR-0033 §10(c)
 - **next step:** مراجعة مستقلة للرأس النهائي ⇒ `APPROVE` ⇒ أمر مالك منفصل بشأن الدمج ⇒ وكيل دمج ثالث مستقل. والمتبقي بعد النفاذ في `OD-R3-MIGRATE-1` §(ل)
 - **do not touch:** `H-0044` وما قبله · `ADR-0039` و`ADR-0040` والقاموس · `constitution.md` · `AUTHORITY.md` · `methodology/**` · `catalogs/**` · `phases/**` · `ui/**` · مستودعا المنصة و`aql` · شروط التجميد و`FP-0001`
 - **notes for next agent:** ابدأ بـ§9.1 من نموذج الوكلاء. ثم اقرأ `OD-R3-MIGRATE-1` §(ز) و§(ل). والتبعية المفتوحة في عقد `Candidate` لا تُحسم من داخله: وعاؤها ومسؤولها وموعدها في صفها. ولا تُكتب قيمة لبنية جزء بلا نص يثبتها، ولا يُخترع اسم لعنصر لا يسمّيه مصدر
+
+**السجل الحاكم السابق للدمج — PR #27** (‏`ADR-0033` بند 10-(ز) وبند 12 · `methodology/agent-execution-model.md` §18.2-8)
+
+> أُضيف في التزام مخطَّط بعد قراءة رقم الطلب من GitHub، وليس تصحيحاً. والنص نفسه مثبَّت في `decisions/open-decisions.md` → `OD-R3-MIGRATE-1` §(ن). **وهو سجل PR #27 وحده.**
+
+- **actual PR number:** **`#27`** (Draft، قاعدته `main`، وفرعه `claude/bold-turing-aob3er`) — مُلتقَط من GitHub. ولا موافقة سُجّلت ولا دمج وقع
+
+```text
+Authorization Principal       = Owner (SA)
+Owner Order Reference         = AQLORA-R3-MIGRATE-5-20261230 — OWNER EXECUTION ORDER — AQLORA R3
+                                (specification only, L1, one draft PR, no merge, no Ready)
+Owner Decision Date           = 2026-12-30 (Asia/Dubai)
+Repository                    = sa4devops/local-rag-enterprise-specs
+PR                            = #27 (Draft)
+Source Branch                 = claude/bold-turing-aob3er
+Target Branch                 = main
+Base SHA                      = e6a4a403ff1c9100b961f9a3ecafa0c66bd413fe
+Predecessor Merge             = PR #26
+Commit Model                  = 8 planned linear commits: template; five contracts, one each;
+                                decision record with handoff and index; then this record;
+                                ordinary linear corrective commits allowed;
+                                no amend, rebase, squash or force-push
+Permitted Scope               = contracts/screens/SCREEN_CONTRACT_TEMPLATE.md (1.4, status Proposed)
+                                contracts/screens/run.list.md              (0.3, status Candidate)
+                                contracts/screens/admin.record_types.md    (0.3, status Candidate)
+                                contracts/screens/admin.actions.md         (0.3, status Candidate)
+                                contracts/screens/admin.workflows.md       (0.5, status Candidate)
+                                contracts/screens/admin.workflow_detail.md (0.2, status Candidate)
+                                decisions/open-decisions.md  (header; dated referral lines; section OD-R3-MIGRATE-1)
+                                handoff/handoff.md           (resume pointer; entry H-0045)
+                                INDEX.md                     (header; affected rows; total unchanged)
+Required Review Actor         = Independent reviewer/session that did not author this
+                                batch and did not push commits to this branch
+Required Review Result        = APPROVE on the final head, compared against main
+Authorized Execution Actor    = Owner-Authorized Independent Merge Agent
+                                (third session: not author and not reviewer),
+                                only after a later, separate Owner merge order
+Expected Technical Credential = GitHub token for account sa4devops used by the agent environment
+Credential Statement          = The technical account sa4devops is NOT evidence of manual Owner execution
+Merge Method                  = merge commit
+Gates                         = NOT ASSUMED PASSED — no software gates exist in this repository
+Mergeability At Record Time   = NOT AUTHORIZED — Draft; no independent review; no Owner merge order
+Pending Merge SHA — assigned automatically by Git
+```
+
+**نصّ رسالة Merge Commit المتوقَّع — مثبَّتٌ حرفياً:**
+
+```text
+Merge PR #27 — R3 — Migration of the five screen contracts to UI-4 and UI-5, screen contract template 1.4
+
+Governance record: OD-R3-MIGRATE-1 · H-0045
+Executed by Owner-Authorized Independent Merge Agent.
+Technical account sa4devops is not evidence of manual Owner execution.
+```
+
+قواعد المطابقة في `OD-R3-MIGRATE-1` §(ن). والرأس النهائي لا يُثبَّت في أي ملف. وتفويض الدمج غير ممنوح بهذا الأمر.
+
+```text
+SELF_REVIEW_ONLY
+NOT_INDEPENDENT_REVIEW
+DOES_NOT_SATISFY_ADR-0033 §10(c)
+```

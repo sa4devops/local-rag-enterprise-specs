@@ -3529,3 +3529,65 @@ DOES_NOT_SATISFY_ADR-0033 §10(c)
 4. لا يحسم `OD-P3-1` ولا `OD-P3-2` ولا `OD-P3-3` ولا `CC-*` ولا `OD-NM-1`، ولا ترتيب `S5` و`S6` في نموذج مساحة العمل، ولا يغلق `N06` كاملاً.
 5. لا يضيف شرطاً لرفع التجميد ولا شرطاً لإغلاق `R3`، ولا خطوة إلى بوابة.
 6. **الحالة الحاكمة بلا مساس:** `R3` **`ACTIVE — SPECIFICATION ONLY`** · `R4`/`R5` **`NOT_ACTIVATED`** · `FP-0001` **`BLOCKED`** · `OD-FP-0001-FREEZE` **`ACTIVE`** · 51 شاشة · 25 بطاقة · 5 `Candidate` · 0 `Approved`.
+
+### (ن) السجل الحاكم السابق للدمج — PR #27 (‏`ADR-0033` بند 10-(ز) وبند 12 · `methodology/agent-execution-model.md` §18.2-8)
+
+> أُضيف في التزام مخطَّط بعد قراءة رقم الطلب من GitHub، وليس تصحيحاً. **وهو سجل PR #27 وحده**: لا يرث من طلب سابق تفويضاً ولا مراجعة ولا نتيجة. والنص نفسه مثبَّت في `handoff/handoff.md` المدخل `H-0045`.
+
+```text
+Authorization Principal       = Owner (SA)
+Owner Order Reference         = AQLORA-R3-MIGRATE-5-20261230 — OWNER EXECUTION ORDER — AQLORA R3
+                                (specification only, L1, one draft PR, no merge, no Ready)
+Owner Decision Date           = 2026-12-30 (Asia/Dubai)
+Repository                    = sa4devops/local-rag-enterprise-specs
+PR                            = #27 (Draft)
+Source Branch                 = claude/bold-turing-aob3er
+Target Branch                 = main
+Base SHA                      = e6a4a403ff1c9100b961f9a3ecafa0c66bd413fe
+Predecessor Merge             = PR #26
+Commit Model                  = 8 planned linear commits: template; five contracts, one each;
+                                decision record with handoff and index; then this record;
+                                ordinary linear corrective commits allowed;
+                                no amend, rebase, squash or force-push
+Permitted Scope               = contracts/screens/SCREEN_CONTRACT_TEMPLATE.md (1.4, status Proposed)
+                                contracts/screens/run.list.md              (0.3, status Candidate)
+                                contracts/screens/admin.record_types.md    (0.3, status Candidate)
+                                contracts/screens/admin.actions.md         (0.3, status Candidate)
+                                contracts/screens/admin.workflows.md       (0.5, status Candidate)
+                                contracts/screens/admin.workflow_detail.md (0.2, status Candidate)
+                                decisions/open-decisions.md  (header; dated referral lines; section OD-R3-MIGRATE-1)
+                                handoff/handoff.md           (resume pointer; entry H-0045)
+                                INDEX.md                     (header; affected rows; total unchanged)
+Required Review Actor         = Independent reviewer/session that did not author this
+                                batch and did not push commits to this branch
+Required Review Result        = APPROVE on the final head, compared against main
+Authorized Execution Actor    = Owner-Authorized Independent Merge Agent
+                                (third session: not author and not reviewer),
+                                only after a later, separate Owner merge order
+Expected Technical Credential = GitHub token for account sa4devops used by the agent environment
+Credential Statement          = The technical account sa4devops is NOT evidence of manual Owner execution
+Merge Method                  = merge commit
+Gates                         = NOT ASSUMED PASSED — no software gates exist in this repository
+Mergeability At Record Time   = NOT AUTHORIZED — Draft; no independent review; no Owner merge order
+Pending Merge SHA — assigned automatically by Git
+```
+
+**نصّ رسالة Merge Commit المتوقَّع — مثبَّتٌ حرفياً:**
+
+```text
+Merge PR #27 — R3 — Migration of the five screen contracts to UI-4 and UI-5, screen contract template 1.4
+
+Governance record: OD-R3-MIGRATE-1 · H-0045
+Executed by Owner-Authorized Independent Merge Agent.
+Technical account sa4devops is not evidence of manual Owner execution.
+```
+
+**قواعد المطابقة** كما في السجلات السابقة: تُقارن بعد توحيد نهايات الأسطر إلى `LF` وحذف المسافات الطرفية والأسطر الفارغة الزائدة في البداية والنهاية، ولا يُسمح باختلاف كلمة ولا ترتيب سطر. واختلافٌ بعد التطبيع ⇒ `MERGE RECEIPT MISMATCH` ⇒ لا دمج.
+
+**الرأس النهائي لا يُثبَّت في أي ملف**: يُؤخذ من مخرج المراجعة المستقلة ومن الأب الثاني للـMerge Commit (‏`ADR-0033` بند 11 وبند 12-(ج)). **وتفويض الدمج غير ممنوح بهذا الأمر**، ويصدر بأمر مالك مستقل يثبّت رقم الطلب والرأس المتوقَّع والقاعدة. ولا موافقة سُجّلت ولا دمج وقع. ولا تحديث مستودعياً بعد الدمج، ولا طلب لاحقاً لتسجيله.
+
+```text
+SELF_REVIEW_ONLY
+NOT_INDEPENDENT_REVIEW
+DOES_NOT_SATISFY_ADR-0033 §10(c)
+```
