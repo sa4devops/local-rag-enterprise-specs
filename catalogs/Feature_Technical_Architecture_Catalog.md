@@ -2,9 +2,9 @@
 ## منصة تشغيل معرفي مؤسسي تعمل في شبكة مغلقة — الكتالوج التقني والوظيفي المرجعي
 
 > **Document Title:** Feature &amp; Technical Architecture Catalog
-> **Version:** 2.1 — Final (A1–A11 + قرارات ما قبل التنفيذ D1–D9 مدمجة)
+> **Version:** 2.2 — (Δ 2027-01-01 · `ADR-0041`: صف قدرة تفسير طلب القراءة التحليلية في §9 محل توليد SQL بالنموذج · أحداث القراءة التحليلية في §11. وما عداهما بلا تغيير. نافذ عند الدمج المخوّل) (2.1: Final — A1–A11 + قرارات ما قبل التنفيذ D1–D9 مدمجة)
 > **Status:** Current / Accepted
-> **Date:** 2026-07-04
+> **Date:** 2026-07-04 (Δ 2027-01-01)
 > **Supersedes:** v1.0 من هذه الوثيقة + الأقسام المقابلة في «الدراسة المعمارية الكاملة» و«system-design-v1.md» (تاريخية) + أي مخطط يُظهر Open WebUI كسطح رئيسي (Superseded)
 > **Related Documents:** constitution.md · Spec_Driven_Modular_Monolith_Methodology.md · open-decisions.md · phase-roadmap.md · phase-0-foundation-full-stack-skeleton.md
 > **Authority Order (عند التعارض):** 1) constitution.md → 2) Methodology → 3) هذا الكتالوج → 4) تصنيف القرارات المفتوحة → 5) phase-roadmap.md → 6) تصاميم المراحل المعتمدة → 7) superseded/ (تاريخية). أي وثيقة/برومبت قديم يخالف هذا الترتيب يُعد Superseded.
@@ -272,7 +272,7 @@ Docker / Docker Compose (+profiles) **اعتماد** أساس النشر · **lo
 
 ## 9. Capability-to-Model Mapping
 
-> النظام مربوط بـ **capabilities** لا أسماء نماذج؛ الأمثلة توضيحية. تغيير أي capability→model من الأدمن عبر الـ Registry، مع hardware-aware selection وfallback معرّف، وكل استخدام مدقَّق. **تراخيص أوزان النماذج بوابة مزدوجة:** قبل تنفيذ Phase 5 (تشغيلها) وقبل التوزيع (تضمينها في bundle).
+> النظام مربوط بـ **capabilities** لا أسماء نماذج؛ الأمثلة توضيحية. تغيير أي capability→model من الأدمن عبر الـ Registry، مع hardware-aware selection وfallback معرّف، وكل استخدام مدقَّق. **تراخيص أوزان النماذج بوابة مزدوجة:** قبل تنفيذ Phase 5 (تشغيلها) وقبل التوزيع (تضمينها في bundle). **القراءة التحليلية (Δ `ADR-0041`):** النموذج يقترح النية والمعاملات والمحدّدات وفق مخطط معتمد؛ وتوليد الاستعلام وتنفيذه خادميان من تعريف قراءة معتمد، وليسا قدرة نموذج ولا بديلاً عند تعذّره. والبحث المعلن بـ`record.search` لا يمرّ بهذه القدرة.
 
 | Capability | نوع النموذج | GPU؟ | dev؟ | يغيّره الأدمن؟ | C/O | Fallback | مخاطر |
 |---|---|---|---|---|---|---|---|
@@ -280,7 +280,7 @@ Docker / Docker Compose (+profiles) **اعتماد** أساس النشر · **lo
 | reasoning | LLM قوي | نعم | محدود | نعم | Core | chat model | تكلفة |
 | summarization | LLM متوسط | مفضّل | نعم | نعم | Core | chat | فقد دقة |
 | long report | سياق طويل | نعم | محدود | نعم | Core | تقسيم أدق | تكلفة |
-| SQL generation | LLM/coder | مفضّل | نعم | نعم | Core | قوالب SQL | حقن |
+| analytical-read interpretation (وكيل `sql-agent`) | LLM | مفضّل | نعم | نعم | Core | نموذج بديل معرّف، ثم الوضع الحتمي بلا اصطفاف | تفسير خاطئ / حقن تعليمات |
 | code generation | coder | نعم | محدود | نعم | Opt | – | كود ضار |
 | embedding | embedder | مفضّل | نعم | نعم | Core | embed أصغر | جودة استرجاع |
 | reranking | reranker | مفضّل | نعم | نعم | Core | بلا rerank | ترتيب أضعف |
@@ -321,7 +321,7 @@ Docker / Docker Compose (+profiles) **اعتماد** أساس النشر · **lo
 
 ## 11. Audit Events Catalog
 
-> **قاعدة:** كل تغيير مهم يُسجَّل. retention أمثلة قابلة للضبط.
+> **قاعدة:** كل تغيير مهم يُسجَّل. retention أمثلة قابلة للضبط. **القراءة التحليلية (Δ `ADR-0041` §7):** الرفض والتوليد والتنفيذ وقائع متمايزة، ولكل واقعة سجل واحد. ما رفض `PermissionAPI` إذنه عند الفحص يُسجَّل بـ`permission_denied` وحده. و`sql_query_denied` لغياب تعريف معتمد ضمن ما يحق للسائل، والمحجوب كالغائب، أو لاقتراح لا يطابق المخطط. الحقول أدناه أوصاف تُسجَّل حيث تنطبق، ومقابلها في `P6` §15 `sql_agent.denied` و`sql_agent.executed`، وتوحيد الأسماء والحقول في RAR-001 [35]. ولا يحمل السجل نص الطلب الخام، فموضعه مفصول (`OD-RAR-03`)، ولا استدلال النموذج (`OD-RAR-04`).
 
 | الحدث | الفاعل | الهدف | خطورة | حقول لازمة | احتفاظ | موافقة؟ | للأدمن؟ |
 |---|---|---|---|---|---|---|---|
@@ -350,7 +350,7 @@ Docker / Docker Compose (+profiles) **اعتماد** أساس النشر · **lo
 | file_uploaded | user | file | Info | user,file,class | 2y | لا | نعم |
 | media_processed / ocr_completed | system | media/doc | Info | obj,type,model/engine | 1–2y | لا | نعم |
 | rag_query_executed | user | query | Info | user,scope | 6–12m | لا | نعم |
-| sql_query_generated / executed | system | query/db(read) | Info/Med | user,query(,rows) | 1y | لا | نعم |
+| sql_query_denied / generated / executed | system | query/db(read) | Warn/Info/Med | request,user,scope,decision(,reason),definition+version,source,entity refs,protected params,ts(,query بلا قيم)(,result,rows) | 1y | لا | نعم |
 | report_generated | user | report | Info | user,report | 2y | لا | نعم |
 | cache_invalidated | system | cache key | Info | key,reason | 3–6m | لا | جزئي |
 | service_health_alert | system | service | Warn/High | service,state | 1y | لا | نعم |

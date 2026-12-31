@@ -2,7 +2,7 @@
 ## منهجية تحويل المعمارية إلى مواصفات وكود بأسلوب Modular Monolith
 
 > **Document Title:** Spec-driven Development &amp; Modular Monolith Build Methodology
-> **Version:** 2.1 — Final (A1–A11 + D1–D9 مدمجة) · **Status:** Current / Accepted · **Date:** 2026-07-04
+> **Version:** 2.2 — (Δ 2027-01-01 · `ADR-0041`: صفّا `database-generation` و`sql-agent` في §7 وحدهما. نافذ عند الدمج المخوّل) (2.1: Final — A1–A11 + D1–D9 مدمجة) · **Status:** Current / Accepted · **Date:** 2026-07-04 (Δ 2027-01-01)
 > **Supersedes:** v1.0 من هذه الوثيقة
 > **Related:** constitution.md · Feature_Technical_Architecture_Catalog.md · open-decisions.md · phase-roadmap.md · coding-standards.md · testing-strategy.md · license-review.md · adr/README.md · handoff.md
 > **Authority Order:** المرتبة **2** (بعد constitution.md مباشرة). عند التعارض داخل مستواها: النسخة المرجعية للقواعد التشغيلية الموسّعة هي coding-standards.md وtesting-strategy.md.
@@ -94,7 +94,7 @@ repo/
 | screens | 2 | تعريفات الشاشات / لا بيانات السجلات | platform | ScreenMetaAPI | permissions, config, audit, feature-flags | جزئي | P1 |
 | fields | 2 | تعريفات الحقول / لا القيم | platform | FieldMetaAPI | screens, permissions, audit | جزئي | P1 |
 | migrations | 2 | آلية الترحيل المحكوم / لا DDL من نموذج | platform | MigrationAPI | config, audit | لا | P1 |
-| database-generation | 2 | توليد schema من الميتاداتا عبر migrations | platform/apps | GenAPI | screens, fields, migrations, permissions, audit, config | جزئي | P1 |
+| database-generation | 2 | توليد schema من الميتاداتا عبر migrations · تعريف القراءة التحليلية وإصداره في `platform_db` وتوليد عروضه بالخط نفسه (`ADR-0041`) / لا تنفيذ استعلام ولا استدعاء نموذج | platform/apps | GenAPI | screens, fields, migrations, permissions, audit, config | جزئي | P1 |
 | records | 2 | CRUD الكيانات + RLS/FLS / لا تعريف الشاشات | apps (schema-per-app) | RecordAPI | screens, fields, permissions, audit, config | جزئي | P1 |
 | workflows | 2 | دورة حياة workflows / لا اعتماد نهائي | platform | WorkflowAPI | records, screens, permissions, audit, config, feature-flags | جزئي | P2 |
 | approvals | 2 | بوابات الاعتماد + SoD / لا منطق workflow | platform | ApprovalAPI | workflows, permissions, audit, notifications | جزئي | P2 |
@@ -108,7 +108,7 @@ repo/
 | llm-gateway | 3 | توجيه/تنفيذ الاستدعاء (OpenAI-compatible) — **البوابة الوحيدة** | – | GatewayAPI | model-registry, provider-registry, config, audit | نعم | P3 |
 | search | 3 | فهرسة/بحث نصي وهجين | apps + infra | SearchAPI | config, permissions, audit | نعم | P3 |
 | rag | 3 | استرجاع مصفّى بالصلاحية + provenance / لا توليد نهائي | apps + Vec | RagAPI | files, search, permissions, model-registry, llm-gateway, audit, okf | نعم | P3 |
-| sql-agent | 3 | SQL قراءة فقط (allow-list/RLS) / لا DDL/DML | apps (read) | SqlAgentAPI | permissions, audit, config, llm-gateway | نعم | P3 |
+| sql-agent | 3 | تفسير طلب التحليل عبر النموذج، ثم توليد خادمي وتنفيذ `SELECT` مقيَّد على العروض المسموحة (allow-list/RLS/FLS) (`ADR-0041`) / لا DDL/DML · لا نص SQL من نموذج · لا ملكية لتعريف القراءة | apps (read) | SqlAgentAPI | permissions, audit, config, llm-gateway (لتفسير الطلب وحده), database-generation | نعم | P3 |
 | media | 3 | pipeline الوسائط (OCR/vision/audio/video) / لا تخزين خام | Obj + apps | MediaAPI | files, model-registry, llm-gateway, audit, permissions, config | نعم | P3 |
 | **chat (A5)** | 3 | **المحادثات/الجلسات وسياقها ورسائلها** / لا المعرفة ولا النماذج | platform | ChatAPI | permissions, llm-gateway, rag, projects, audit, config | نعم | P4 (Phase 6) |
 | reports | 3 | تقارير قسماً قسماً + استشهاد | reporting | ReportAPI | records, rag, sql-agent, files, permissions, audit, llm-gateway | جزئي | P4 |
