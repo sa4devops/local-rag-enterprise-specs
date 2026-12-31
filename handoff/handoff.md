@@ -1612,6 +1612,10 @@ Second Correction Order Ref.  = AQLORA-R3-PR27-CORRECTION-2 (Owner, 2026-12-31, 
                                 (bounded correction of this same draft PR after Owner acceptance of
                                 the completion published before it; does not replace the orders
                                 above; no merge authority)
+Third Correction Order Ref.   = AQLORA-R3-PR27-CORRECTION-3 (Owner, 2026-12-31, Asia/Dubai)
+                                (bounded correction of this same draft PR after the independent
+                                review of head 876d0b8; does not replace the orders above;
+                                no merge authority)
 Repository                    = sa4devops/local-rag-enterprise-specs
 PR                            = #27 (Draft)
 Source Branch                 = claude/bold-turing-aob3er
@@ -1688,4 +1692,17 @@ DOES_NOT_SATISFY_ADR-0033 §10(c)
   3. **منع الازدواج دليلان في عقدَي `admin.workflows` و`admin.record_types`:** منع الواجهة للإرسال الثاني، ومنع الخادم لأثر ثانٍ عند إعادة إرسال الطلب نفسه. ولا يُستدل بأحدهما على الآخر.
   4. **`permission_denied` لرفض الصلاحية وحده.** إبطال تأكيد قديم والإذن قائم ليس منه.
 - **يُعرض على المراجع المستقل زيادةً على السبع:** (8) موعد `DD-RT-NAVIGATION-SAVE` و`DD-RT-FIELD-ACTIONS`، وهو افتراض صياغة معلَن في §(ع-2). (9) إبقاء `DD-RL-25` صفاً واحداً بسببه هناك. (10) صيغة التكرار الباقية بنصها خارج حدّ الأمر، المذكورة هناك.
+- **الحالة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)` · Draft بلا Ready ولا موافقة ولا دمج · `R3` لم تُغلق
+
+**‏Δ 2026-12-31 — ملحق تصحيح ثالث داخل PR #27 نفسه — لا مدخل handoff جديد**
+
+- **السند:** أمر المالك `AQLORA-R3-PR27-CORRECTION-3`، تاريخ القرار 2026-12-31 (دبي). يكمّل الأوامر السابقة ولا يحل محل أيٍّ منها، ولا يمنح سلطة دمج. السجل في `OD-R3-MIGRATE-1` §(ف).
+- **الرأس السابق:** `876d0b8d4e8efd2ef381158fa5cbd988437c564a`، ونتيجة المراجعة المستقلة عليه كما ينقلها الأمر `REQUEST CHANGES`. والأساس بلا تغيير. والتصحيح التزام خطي واحد.
+- **ما تغيّر في النصوص:** العقود الخمسة في المواضع المسمّاة في §(ف-2) · `OD-R3-MIGRATE-1` في (أ) و(ط) و(ي) و(ن) و(ف) · وهنا: سجل ما قبل الدمج بحقل الأمر الثالث، وهذا الملحق. والقالب و`INDEX.md` وسطر الاستئناف بلا تغيير، وكذلك الإصدارات والحالات والأسطح وأهداف التركيز والاتجاهات والمواعيد. ولم تُضف تبعية ولم تُغلق، وحُرّر وصف أربع مسمّاة في §(ف-5).
+- **ما يلزم الوكيل التالي معرفته:**
+  1. **دليل الواجهة ودليل الخادم في الخلية (4) منفصلان في العقود الخمسة**، لكل فعل يكتب. وهذا يحل محل البند (3) من الملحق السابق، وكان يخص عقدين.
+  2. **ما قبل الإقرار له دليله:** «الواجهة أثناء الانتظار» في الخلية (6). و«حالة الواجهة» معرَّفة بما بعد الإقرار، فلا تثبت ما قبله.
+  3. **زر نسخ رمزَي رفض التقديم** في `admin.workflows` جزء مسمّى من البند (5) وله صفّا إعلان، ولا ينتظر `MIG-D1`. وزرا خطأ التحميل وخطأ لوحة التحقق باقيان في `DD-WF-STATE-ORDER`.
+  4. **الأعداد:** المفتوح 140 و`MIG-T01` يحمل 139 كما هما. وصفوف جدول الإعلان 233.
+- **يُعرض على المراجع المستقل:** النقطة (10) من الملحق السابق عولجت هنا. ويُضاف: (11) تصحيح توقيت الخلية (6) في `admin.workflows`، وهو قراءة معلَنة لحدّ الأمر بسببها في §(ف-2).
 - **الحالة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)` · Draft بلا Ready ولا موافقة ولا دمج · `R3` لم تُغلق
