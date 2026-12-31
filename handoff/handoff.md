@@ -1580,7 +1580,7 @@ DOES_NOT_SATISFY_ADR-0033 §10(c)
 - **completed:**
   1. **القالب** ‏`1.3 ⇒ 1.4`: §3.2-أ المرجع المحلي للضابط · §5-أ الحد الأدنى لقبول الأفعال وبنوده في §8 · §7-ب بيان إغلاق التبعيات المحسومة. الأقسام الثمانية ومخطط `surfaces[]` ودورة الاعتماد بلا تغيير.
   2. **العقود الخمسة** بإصداراتها: `run.list` 0.3 · `admin.record_types` 0.3 · `admin.actions` 0.3 · `admin.workflows` 0.5 · `admin.workflow_detail` 0.2. الأسطح الثلاثون بمعرّفاتها وأنواعها، وبيانات §2 وأفعاله وصلاحيته وأحداثه بلا تغيير. وصُحّحت فيه إحالة قسم في ملاحظة واحدة من `run.list` وأخرى من `admin.workflows`.
-  3. **`OD-R3-MIGRATE-1`** في `open-decisions.md` (‏`4.7 ⇒ 4.8`): القرارات السبعة، والبنود الـ32 والمواضع الـ13 بمواضعها، وأهداف التركيز الـ22 (تغيّر 10 وبقي 12)، وحصر التبعيات: 42 أصلية = 12 مغلقة + 2 مقسومتان + 5 أُغلق شق منها + 23 باقية، و109 جديدة، والمفتوح الآن 137، ويجمعها عدا `DD-RL-21` نقل حاكم واحد `MIG-T01`. وأسطر إحالة مؤرَّخة تحت المعرّفات المتأثرة.
+  3. **`OD-R3-MIGRATE-1`** في `open-decisions.md` (‏`4.7 ⇒ 4.8`): القرارات السبعة، والبنود الـ32 والمواضع الـ13 بمواضعها، وأهداف التركيز الـ22 (تغيّر 10 وبقي 12)، وحصر التبعيات: 42 أصلية = 12 مغلقة + 2 مقسومتان + 6 أُغلق شق منها + 22 باقية، و112 جديدة، والمفتوح الآن 140، ويجمعها عدا `DD-RL-21` نقل حاكم واحد `MIG-T01`. وأسطر إحالة مؤرَّخة تحت المعرّفات المتأثرة.
 - **الحالة المكتوبة:** `RECORDED — EFFECTIVE UPON AUTHORIZED MERGE`. وهي مشروطة: لا يُعد قيد الترحيل مستوفى ولا النقول الخمسة مغلقة قبل الدمج المخوّل
 - **not completed (مقصود):** لا ترقية لعقد ولا للقالب · لا عمل على العقود الـ46 ولا البطاقات الـ26 ولا ADR المواءمة · لا حسم لـ`RV22-05` ولا `RV22-06` ولا `OD-NM-1` ولا `OD-P3-1` ولا `OD-P3-2` ولا `OD-P3-3` · لا إغلاق كاملاً لـ`N06` ولا لـ`N12`: الباقي منهما في `OD-R3-MIGRATE-1` §(ح) · لا إصلاح لـ`UI4-T05`..`UI4-T07` ولا `UI5-T02`
 - **files changed (تسعة، لا جديد فيها):** `contracts/screens/SCREEN_CONTRACT_TEMPLATE.md` · `contracts/screens/run.list.md` · `contracts/screens/admin.record_types.md` · `contracts/screens/admin.actions.md` · `contracts/screens/admin.workflows.md` · `contracts/screens/admin.workflow_detail.md` · `decisions/open-decisions.md` · `handoff/handoff.md` (سطر الاستئناف وهذا المدخل) · `INDEX.md`
@@ -1608,6 +1608,10 @@ Owner Decision Date           = 2026-12-30 (Asia/Dubai)
 Correction Order Reference    = AQLORA-R3-PR27-CORRECTION-1 (Owner, 2026-12-31, Asia/Dubai)
                                 (bounded correction of this same draft PR and recording of Owner
                                 directions; does not replace the order above; no merge authority)
+Second Correction Order Ref.  = AQLORA-R3-PR27-CORRECTION-2 (Owner, 2026-12-31, Asia/Dubai)
+                                (bounded correction of this same draft PR after Owner acceptance of
+                                the completion published before it; does not replace the orders
+                                above; no merge authority)
 Repository                    = sa4devops/local-rag-enterprise-specs
 PR                            = #27 (Draft)
 Source Branch                 = claude/bold-turing-aob3er
@@ -1671,4 +1675,17 @@ DOES_NOT_SATISFY_ADR-0033 §10(c)
   4. **التبعيات:** المفتوح 137 صفاً محلياً، وليس 137 قراراً. و`MIG-T01` يحمل 136 منها. و`DD-RL-21` خارجه: عقد `run.form` لازم لخروج `R3` ولا يُنقل.
   5. **سحب الإذن بعد المعاينة** رفض قبل أي جلب، بلا معاينة ولا فرق: القالب §5-أ القاعدة 7. ودليل عدم كشف الوجود يقابل هدفاً قائماً بآخر غير موجود: القاعدة 4. ومآل السطح المفتوح باقٍ في تبعيات تغيّر النطاق.
 - **نموذج الدفعة:** ثمانية التزامات مخطَّطة ثم التزامات تصحيح خطية. والرأس النهائي يحتاج مراجعة مستقلة كاملة، ولا يُثبَّت في أي ملف.
+- **الحالة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)` · Draft بلا Ready ولا موافقة ولا دمج · `R3` لم تُغلق
+
+**‏Δ 2026-12-31 — ملحق تصحيح ثانٍ داخل PR #27 نفسه — لا مدخل handoff جديد**
+
+- **السند:** أمر المالك `AQLORA-R3-PR27-CORRECTION-2`، تاريخ القرار 2026-12-31 (دبي). اعتمد به المالك الإبقاء على الاستكمال السابق مع تصحيحات محددة. ولا يحل محل الأمرين السابقين، ولا يمنح سلطة دمج. السجل في `OD-R3-MIGRATE-1` §(ع).
+- **الرأس السابق:** `56ebd74f9e450a1872295016076dec12ab0e05d9`، ونتيجة المراجعة عليه كما ينقلها الأمر `REQUEST CHANGES`. والأساس بلا تغيير. والتصحيح التزام خطي واحد.
+- **ما تغيّر في النصوص:** `admin.record_types` و`admin.workflows` و`run.list` و`admin.workflow_detail` في المواضع المسمّاة في §(ع-2) · `OD-R3-MIGRATE-1` في (أ) و(ز) و(ح) و(ط) و(ي) و(ك-2) و(ن) و(ع) · سطر إحالة تحت `DD-RT-SIBLING-SCREENS` في `OD-R3-CONTRACTS-2` §(ج) · صف `admin.record_types` في `INDEX.md` · وهنا: أعداد «completed» (3)، وسجل ما قبل الدمج بحقل الأمر الثاني، وهذا الملحق. والقالب و`admin.actions` وسطر الاستئناف بلا تغيير، وكذلك الإصدارات والحالات والاتجاهات والمواعيد القائمة.
+- **ما يلزم الوكيل التالي معرفته:**
+  1. **التبعيات الآن:** المفتوح 140 صفاً محلياً، و`MIG-T01` يحمل 139 منها، و`DD-RL-21` خارجه. وهذا يحل محل العدد في بند «التبعيات» من الملحق السابق، وكان صحيحاً وقته.
+  2. **حسم حدّ التبويب لا يغلق ربط قراءته.** الحدود في `DD-RT-SIBLING-SCREENS`، وما يكتبه حفظ «التنقّل» في `DD-RT-NAVIGATION-SAVE`، وصلة `field.add/edit` بزر الحفظ في `DD-RT-FIELD-ACTIONS`، وقراءة تبويبَي «التنقّل» و«التوثيق» إن ثبتت في `DD-RT-READ-BINDING` بموعد `MIG-D3`. ولكلٍّ من `admin.fields` و`admin.navigation` و`admin.generation_docs` عقد `Candidate` واجب قبل إغلاق `R3`، ولا يُنقل.
+  3. **منع الازدواج دليلان في عقدَي `admin.workflows` و`admin.record_types`:** منع الواجهة للإرسال الثاني، ومنع الخادم لأثر ثانٍ عند إعادة إرسال الطلب نفسه. ولا يُستدل بأحدهما على الآخر.
+  4. **`permission_denied` لرفض الصلاحية وحده.** إبطال تأكيد قديم والإذن قائم ليس منه.
+- **يُعرض على المراجع المستقل زيادةً على السبع:** (8) موعد `DD-RT-NAVIGATION-SAVE` و`DD-RT-FIELD-ACTIONS`، وهو افتراض صياغة معلَن في §(ع-2). (9) إبقاء `DD-RL-25` صفاً واحداً بسببه هناك. (10) صيغة التكرار الباقية بنصها خارج حدّ الأمر، المذكورة هناك.
 - **الحالة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)` · Draft بلا Ready ولا موافقة ولا دمج · `R3` لم تُغلق
