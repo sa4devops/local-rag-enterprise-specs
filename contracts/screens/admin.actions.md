@@ -196,7 +196,7 @@ surfaces:
 | `screens.admin.actions@0.3 / page_action_contract_editor / §3-د (8)` | الموضع | `static` | تعيين — يعيّنه هذا العقد في §3-د (8) | هذا العقد بإصداره والسطح والبند |
 | `screens.admin.actions@0.3 / page_action_contract_editor / §3-د (8) / تعريف · صلاحية · تحقق · مخاطر/تأكيد · أثر · تدقيق` | الموضع | `static` | تعيين — يعيّنه هذا العقد في §3-د (8) | هذا العقد بإصداره والسطح والبند. ومحتوى كل تبويب صفّا البند (9) |
 | `screens.admin.actions@0.3 / page_action_contract_editor / §3-د (9)` | الموضع | `static` | تعيين — يعيّنه هذا العقد في §3-د (9) | هذا العقد بإصداره والسطح والبند |
-| `screens.admin.actions@0.3 / page_action_contract_editor / §3-د (9)` | المحتوى | `DD-AC-17` | — | `DD-AC-1` · `DD-AC-4` · `DD-AC-21`: أيّ النسختين تُحمَّل |
+| `screens.admin.actions@0.3 / page_action_contract_editor / §3-د (9)` | المحتوى | `DD-AC-17` | — | `DD-AC-1` · `DD-AC-4` · `DD-AC-21`: أيّ النسختين تُحمَّل · `DD-AC-29`: مرجع `risk_level` |
 | `screens.admin.actions@0.3 / page_action_contract_editor / §3-د (10)` | الموضع | `static` | تعيين — يعيّنه هذا العقد في §3-د (10) | هذا العقد بإصداره والسطح والبند |
 | `screens.admin.actions@0.3 / page_action_contract_editor / §3-د (10) / زر الحفظ · زر الاعتماد · زر «تفعيل» · زر الإلغاء` | — | `static` | تعيين — يعيّنه هذا العقد في §3-د (10) | هذا العقد بإصداره والسطح والبند. وربط زر الاعتماد وزر «تفعيل»: `DD-AC-16`. وأثر زر الحفظ في النسخ: `DD-AC-21` |
 | ``screens.admin.actions@0.3 / page_action_contract_editor / §3-ب صف `page_action_contract_editor` عمود «الخروج» / نتيجة الحفظ`` | — | `static` | تعيين — يعيّنه هذا العقد في §3-ب صف `page_action_contract_editor` عمود «الخروج» | هذا العقد بإصداره والسطح وموضع النص. نقص موضع الترتيب: `DD-AC-24`. وفشل الحفظ الذي يحمله البند (7) خارج هذا الصف |
