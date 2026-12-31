@@ -4270,3 +4270,70 @@ DOES_NOT_SATISFY_ADR-0033 §10(c)
 3. لا يضيف شرطاً لإغلاق `R3` ولا لرفع التجميد. ولا يفعّل `R4` ولا `R5` ولا `P6` ولا `P7`.
 4. لا يحسم `REQ28-15` ولا `PL28-VIEW` ولا `RV22-05` ولا `RV22-06` ولا `D9`.
 5. **الحالة الحاكمة بلا مساس:** `R3` **`ACTIVE — SPECIFICATION ONLY`** · `R4`/`R5` **`NOT_ACTIVATED`** · `FP-0001` **`BLOCKED`** · `OD-FP-0001-FREEZE` **`ACTIVE`** · 51 شاشة · 25 بطاقة · 5 `Candidate` · 0 `Approved`، وهي قيم الأساس نفسها.
+
+### (ط) السجل الحاكم السابق للدمج — PR #28 (‏`ADR-0033` بند 10-(ز) وبند 12 · `methodology/agent-execution-model.md` §18.2-8)
+
+> أُضيف في الالتزام الثاني المخطَّط بعد قراءة رقم الطلب من GitHub، وليس تصحيحاً. **وهو سجل PR #28 وحده**: لا يرث من طلب سابق تفويضاً ولا مراجعة ولا نتيجة. والنص نفسه مثبَّت في `handoff/handoff.md` المدخل `H-0046`.
+
+```text
+Authorization Principal       = Owner (SA)
+Owner Order Reference         = AQLORA-R3-QUERY-ALIGNMENT — Owner order for query generation alignment only
+                                (specification only, L1, one draft PR, no merge, no Ready)
+Owner Decision Date           = 2027-01-01 (Asia/Dubai)
+Repository                    = sa4devops/local-rag-enterprise-specs
+PR                            = #28 (Draft)
+Source Branch                 = claude/loving-hamilton-z9m0k3
+Target Branch                 = main
+Base SHA                      = 1ebe6b19be747f75130c296df6ebfe199642e745
+Predecessor Merge             = PR #27
+Commit Model                  = 2 planned linear commits: content, then this record;
+                                ordinary linear corrective commits allowed;
+                                no amend, rebase, squash or force-push
+Permitted Scope               = decisions/adr/ADR-0041-governed-query-generation.md (new)
+                                catalogs/Feature_Technical_Architecture_Catalog.md
+                                                             (header; section 9 capability row and note;
+                                                              section 11 read events)
+                                methodology/Spec_Driven_Modular_Monolith_Methodology.md
+                                                             (header; section 7 rows database-generation
+                                                              and sql-agent)
+                                decisions/adr/README.md      (header; row ADR-0041)
+                                traceability/TRACEABILITY_MATRIX.md (version line; row ADR-0041)
+                                decisions/open-decisions.md  (header; dated referral lines;
+                                                              section OD-R3-QUERY-1)
+                                handoff/handoff.md           (resume pointer; entry H-0046)
+                                INDEX.md                     (header; affected rows; total)
+Author Roles                  = Specification Architect and Execution Agent: the authoring session,
+                                by delegation; it does not review or merge this batch
+Required Review Actor         = Independent reviewer/session that did not author this
+                                batch and did not push commits to this branch
+Required Review Result        = APPROVE on the final head, compared against main
+Authorized Execution Actor    = Owner-Authorized Independent Merge Agent
+                                (third session: not author and not reviewer),
+                                only after a later, separate Owner merge order
+Expected Technical Credential = GitHub token for account sa4devops used by the agent environment
+Credential Statement          = The technical account sa4devops is NOT evidence of manual Owner execution
+Merge Method                  = merge commit
+Gates                         = NOT ASSUMED PASSED — no software gates exist in this repository
+Mergeability At Record Time   = NOT AUTHORIZED — Draft; no independent review; no Owner merge order
+Pending Merge SHA — assigned automatically by Git
+```
+
+**نصّ رسالة Merge Commit المتوقَّع — مثبَّتٌ حرفياً:**
+
+```text
+Merge PR #28 — R3 — Governed query generation: ADR-0041, catalog and methodology alignment
+
+Governance record: OD-R3-QUERY-1 · ADR-0041 · H-0046
+Executed by Owner-Authorized Independent Merge Agent.
+Technical account sa4devops is not evidence of manual Owner execution.
+```
+
+**قواعد المطابقة** كما في السجلات السابقة: تُقارن بعد توحيد نهايات الأسطر إلى `LF` وحذف المسافات الطرفية والأسطر الفارغة الزائدة في البداية والنهاية، ولا يُسمح باختلاف كلمة ولا ترتيب سطر. واختلافٌ بعد التطبيع ⇒ `MERGE RECEIPT MISMATCH` ⇒ لا دمج.
+
+**الرأس النهائي لا يُثبَّت في أي ملف**: يُؤخذ من مخرج المراجعة المستقلة ومن الأب الثاني للـMerge Commit (‏`ADR-0033` بند 11 وبند 12-(ج)). **وتفويض الدمج غير ممنوح بهذا الأمر**، ويصدر بأمر مالك مستقل يثبّت رقم الطلب والرأس المتوقَّع والقاعدة. ولا موافقة سُجّلت ولا دمج وقع. ولا تحديث مستودعياً بعد الدمج.
+
+```text
+SELF_REVIEW_ONLY
+NOT_INDEPENDENT_REVIEW
+DOES_NOT_SATISFY_ADR-0033 §10(c)
+```
