@@ -1616,6 +1616,10 @@ Third Correction Order Ref.   = AQLORA-R3-PR27-CORRECTION-3 (Owner, 2026-12-31, 
                                 (bounded correction of this same draft PR after the independent
                                 review of head 876d0b8; does not replace the orders above;
                                 no merge authority)
+Fourth Correction Order Ref.  = AQLORA-R3-PR27-CORRECTION-4 (Owner, 2026-12-31, Asia/Dubai)
+                                (bounded correction of this same draft PR after the independent
+                                review of head 672b013; does not replace the orders above;
+                                no merge authority)
 Repository                    = sa4devops/local-rag-enterprise-specs
 PR                            = #27 (Draft)
 Source Branch                 = claude/bold-turing-aob3er
@@ -1705,4 +1709,16 @@ DOES_NOT_SATISFY_ADR-0033 §10(c)
   3. **زر نسخ رمزَي رفض التقديم** في `admin.workflows` جزء مسمّى من البند (5) وله صفّا إعلان، ولا ينتظر `MIG-D1`. وزرا خطأ التحميل وخطأ لوحة التحقق باقيان في `DD-WF-STATE-ORDER`.
   4. **الأعداد:** المفتوح 140 و`MIG-T01` يحمل 139 كما هما. وصفوف جدول الإعلان 233.
 - **يُعرض على المراجع المستقل:** النقطة (10) من الملحق السابق عولجت هنا. ويُضاف: (11) تصحيح توقيت الخلية (6) في `admin.workflows`، وهو قراءة معلَنة لحدّ الأمر بسببها في §(ف-2).
+- **الحالة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)` · Draft بلا Ready ولا موافقة ولا دمج · `R3` لم تُغلق
+
+**‏Δ 2026-12-31 — ملحق تصحيح رابع داخل PR #27 نفسه — لا مدخل handoff جديد**
+
+- **السند:** أمر المالك `AQLORA-R3-PR27-CORRECTION-4`، تاريخ القرار 2026-12-31 (دبي). يكمّل الأوامر السابقة ولا يحل محل أيٍّ منها، ولا يمنح سلطة دمج. السجل في `OD-R3-MIGRATE-1` §(ص).
+- **الرأس السابق:** `672b013de4c1eb66e6408e920be062ca9f803a06`، ونتيجة المراجعة المستقلة عليه كما ينقلها الأمر `REQUEST CHANGES`. والأساس بلا تغيير. والتصحيح التزام خطي واحد.
+- **ما تغيّر في النصوص:** `admin.actions` و`admin.record_types` و`run.list` في المواضع المسمّاة في §(ص-2) · `OD-R3-MIGRATE-1` في (أ) و(ط) و(ي) و(ن) و(ص) · وهنا: سجل ما قبل الدمج بحقل الأمر الرابع، وهذا الملحق. والقالب و`admin.workflows` و`admin.workflow_detail` و`INDEX.md` وسطر الاستئناف بلا تغيير، وكذلك الإصدارات والحالات والأسطح وأهداف التركيز والاتجاهات والمواعيد. ولم تُضف تبعية ولم تُغلق، وحُرّر وصف ثلاث.
+- **ما يلزم الوكيل التالي معرفته:**
+  1. **زر النسخ عند فشل الحفظ** في `admin.actions` و`admin.record_types` مذكور بلا تعيين. ونقصه في `DD-AC-24` و`DD-RT-STATE-ORDER`، لـ`MIG-D1`. واستثناء ملخّص الأخطاء فيهما لا يشمله.
+  2. **زر النسخ في حوار التصدير** من `run.list` معيَّن داخل الخطأ العام وله صف إعلان. ولا نص يثبت مثله لخطأ الحقل. وموضعه من الترتيب باقٍ في `DD-RL-26`.
+  3. **الأعداد:** صفوف جدول الإعلان 234. وهذا يحل محل العدد في الملحق السابق، وكان صحيحاً وقته. والمفتوح 140 و`MIG-T01` يحمل 139 كما هما.
+- **يُعرض على المراجع المستقل:** (12) الحكم بأن زر النسخ عند فشل الحفظ مذكور بلا تعيين في العقدين الإداريين، ومعيَّن في حوار التصدير، بسببه في §(ص-2).
 - **الحالة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)` · Draft بلا Ready ولا موافقة ولا دمج · `R3` لم تُغلق
