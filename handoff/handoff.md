@@ -1790,7 +1790,7 @@ DOES_NOT_SATISFY_ADR-0033 §10(c)
 
 **السجل الحاكم السابق للدمج — PR #28** (‏`ADR-0033` بند 10-(ز) وبند 12 · `methodology/agent-execution-model.md` §18.2-8)
 
-> أُضيف في الالتزام الثاني المخطَّط بعد قراءة رقم الطلب من GitHub، وليس تصحيحاً. والنص نفسه مثبَّت في `decisions/open-decisions.md` → `OD-R3-QUERY-1` (ط). **وهو سجل PR #28 وحده.**
+> أُضيف في الالتزام الثاني المخطَّط بعد قراءة رقم الطلب من GitHub، وليس تصحيحاً. ثم زيد فيه حقل أمر التصحيح الأول، وضُبط سطر `Mergeability` على حاله. والنص نفسه مثبَّت في `decisions/open-decisions.md` → `OD-R3-QUERY-1` (ط). **وهو سجل PR #28 وحده.**
 
 - **actual PR number:** **`#28`** (Draft، قاعدته `main`، وفرعه `claude/loving-hamilton-z9m0k3`) — مُلتقَط من GitHub. ولا موافقة سُجّلت ولا دمج وقع
 
@@ -1799,6 +1799,10 @@ Authorization Principal       = Owner (SA)
 Owner Order Reference         = AQLORA-R3-QUERY-ALIGNMENT — Owner order for query generation alignment only
                                 (specification only, L1, one draft PR, no merge, no Ready)
 Owner Decision Date           = 2027-01-01 (Asia/Dubai)
+Correction Order Reference    = AQLORA-R3-PR28-CORRECTION-1 (Owner, 2027-01-01, Asia/Dubai)
+                                (first bounded correction of this same draft PR, within the order
+                                above, after the independent review of head 5de196e; does not
+                                replace the order above; no merge authority)
 Repository                    = sa4devops/local-rag-enterprise-specs
 PR                            = #28 (Draft)
 Source Branch                 = claude/loving-hamilton-z9m0k3
@@ -1833,7 +1837,7 @@ Expected Technical Credential = GitHub token for account sa4devops used by the a
 Credential Statement          = The technical account sa4devops is NOT evidence of manual Owner execution
 Merge Method                  = merge commit
 Gates                         = NOT ASSUMED PASSED — no software gates exist in this repository
-Mergeability At Record Time   = NOT AUTHORIZED — Draft; no independent review; no Owner merge order
+Mergeability At Record Time   = NOT AUTHORIZED — Draft; no independent approval; no Owner merge order
 Pending Merge SHA — assigned automatically by Git
 ```
 
@@ -1854,3 +1858,18 @@ SELF_REVIEW_ONLY
 NOT_INDEPENDENT_REVIEW
 DOES_NOT_SATISFY_ADR-0033 §10(c)
 ```
+
+**‏Δ 2027-01-01 — ملحق تصحيح أول داخل PR #28 نفسه — لا مدخل handoff جديد**
+
+- **السند:** أمر المالك `AQLORA-R3-PR28-CORRECTION-1`، ضمن `AQLORA-R3-QUERY-ALIGNMENT`. لا يحل محله ولا يمنح سلطة دمج. والسجل في `OD-R3-QUERY-1` (ي).
+- **الرأس السابق:** `5de196e9b587bc04bfcb979f81d3185f78792d91`، ونتيجة المراجعة المستقلة عليه كما ينقلها الأمر `REQUEST CHANGES` بنتيجتين `F1` و`F2`. ولم تُسجَّل على GitHub. والأساس بلا تغيير.
+- **ما تغيّر في النصوص:** `ADR-0041` في §1 و§3 و§4 و§5 و§7 وما يتبعها في المخاطر والانتقال والحالة · الكتالوج §11، فقرة القراءة التحليلية وحدها · `OD-R3-QUERY-1`: القسم (ي)، وعلامات في (ب) و(هـ) و(و)، والبند 6 من `QRY-T02`، وسجل ما قبل الدمج · وهنا: السجل نفسه وهذا الملحق · صف `handoff` في `INDEX.md`. والمنهجية وسجل الـADR ومصفوفة التتبّع بلا تغيير، وكذلك الإصدارات والأعداد والاعتمادات.
+- **ما يلزم الوكيل التالي معرفته:**
+  1. **`F1`:** التحقق الحتمي الخادمي من الإذن والنطاق والإصدار، ومن الاقتراح ومدخلاته ومحدّداته ومراجعه مقابل المخطط وقواعد الأعمال السارية، **قبل التوليد ثم مباشرة قبل كل تنفيذ**. وتغيّر الإصدار يُبطل الاستعلام، ولا ينتقل الاقتراح تلقائياً. والمعنى الذي لا يثبت يلزمه استيضاح أو طلب جديد. وهذا يحل محل ما في الاشتقاق (8).
+  2. **`F2`:** `sql_query_denied` مرة واحدة عند قرار الرفض النهائي، بنص واحد في الكتالوج §11 والقرار. والاستيضاح وعدم مطابقة كيان مسمّى ليسا رفضاً. وهذا يقيّد الاشتقاق (1).
+  3. **طلب `reports`** عليه التحقق نفسه، ويعود السبب إليه لا إلى المنسّق. وما يفعله بعده في `QRY-T02` البند 6.
+  4. **القواعد الخادمية** المعلنة خارج التعريف: موضعها ومجموعتها ومعيار قبولها في `OD-RAR-05` و`REQ28-04`، ولم تُحسم.
+  5. **الحصيلة:** لقطة (و) باقية `13 = 8 + 5 + 0`. ونتيجة التصحيح منفصلة في (ي-5): `15 = 10 + 5 + 0`.
+- **يُعرض على المراجع المستقل:** (5) الصياغات الثلاث المشتقة في (ي-2)، البنود 10 إلى 12. (6) تصنيف `F1` و`F2` `COMPLETE` عملَ منفّذ، مع بقائهما بلا إغلاق حتى يصدر حكم المراجعة.
+- **next step:** مراجعة مستقلة كاملة للرأس الجديد مقابل `main`، ثم أمر دمج منفصل من SA لوكيل ثالث
+- **الحالة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)` · Draft بلا Ready ولا موافقة ولا دمج · `R3` لم تُغلق
