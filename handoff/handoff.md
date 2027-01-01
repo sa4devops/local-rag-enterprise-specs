@@ -3,7 +3,7 @@
 > **Version:** 1.1 (Δ 2026-07-11: توضيح اتفاقية الأرشفة وترتيب القراءة — تحسين للآلية القائمة لا نظام موازٍ) · **Status:** Current / Accepted · **Date:** 2026-07-11 (الأصل 2026-07-02) · **Authority:** ينفّذ Methodology §14.
 > **القواعد:** لا تُغلق أي جلسة/مهمة/مرحلة دون تعبئة إدخال كامل هنا · يُؤرشف الإدخال السابق في `handoff/archive/` بتاريخه · الوكيل التالي **يقرأ هذا الملف قبل أي عمل** ويحترم قائمة «Do not touch» حرفياً · إن كانت المتطلبات غامضة: يسأل ولا يكتب.
 > **اتفاقية التشغيل (Δ 2026-07-11):** هذا الملف هو **السجل المتجدد الوحيد** (الإدخالات H-NNNN تتراكم فيه) · عند **إغلاق كل مرحلة تنفيذية** تُؤخذ لقطة مؤرشفة باسم `handoff/archive/PHASE_N_HANDOFF-YYYY-MM-DD.md` · **ترتيب القراءة:** آخر إدخال أولاً ثم الأقدم عند الحاجة فقط — ولا يُنشأ أي نظام handoff موازٍ.
-> **الاستئناف (Δ 2026-12-28):** قبل أي إجابة أو خطة تعتمد على حالة المشروع طبّق `methodology/agent-execution-model.md` §9.1. والمستحق قبل كل بوابة في `decisions/open-decisions.md` → `AQLORA-RESUME-NOTES-20261228` §(ز). (Δ 2026-12-29: وما بعد `UI-4` في `OD-R3-UI-4` §(و)، نافذٌ مع دمجه.) (Δ 2026-12-30: وما بعد `UI-5` في `OD-R3-UI-5` §(ط)، نافذٌ مع دمجه.) (Δ 2026-12-30: وما بعد ترحيل العقود الخمسة في `OD-R3-MIGRATE-1` §(ل)، نافذٌ مع دمجه.) (Δ 2026-12-31: **ما يُعرض على SA عند كل مناسبة** — التأليف الجماعي والبطاقات وترقية العقود ومراجعة الخروج — في `OD-R3-MIGRATE-1` §(ل-2)، واتجاهات المالك `MIG-D1`..`MIG-D5` في §(ك-2)، نافذةٌ مع دمجه.)
+> **الاستئناف (Δ 2026-12-28):** قبل أي إجابة أو خطة تعتمد على حالة المشروع طبّق `methodology/agent-execution-model.md` §9.1. والمستحق قبل كل بوابة في `decisions/open-decisions.md` → `AQLORA-RESUME-NOTES-20261228` §(ز). (Δ 2026-12-29: وما بعد `UI-4` في `OD-R3-UI-4` §(و)، نافذٌ مع دمجه.) (Δ 2026-12-30: وما بعد `UI-5` في `OD-R3-UI-5` §(ط)، نافذٌ مع دمجه.) (Δ 2026-12-30: وما بعد ترحيل العقود الخمسة في `OD-R3-MIGRATE-1` §(ل)، نافذٌ مع دمجه.) (Δ 2026-12-31: **ما يُعرض على SA عند كل مناسبة** — التأليف الجماعي والبطاقات وترقية العقود ومراجعة الخروج — في `OD-R3-MIGRATE-1` §(ل-2)، واتجاهات المالك `MIG-D1`..`MIG-D5` في §(ك-2)، نافذةٌ مع دمجه.) (Δ 2027-01-01: وما بعد مواءمة توليد الاستعلامات في `OD-R3-QUERY-1` (ز)، نافذٌ مع دمجه.)
 
 ## القالب (يُنسخ لكل إدخال)
 ```
@@ -1757,4 +1757,119 @@ DOES_NOT_SATISFY_ADR-0033 §10(c)
   2. **سؤال حوار النزاع حُصر:** يبقى مفتوحاً أيُغلق الحوار حين تفشل كتابة «استبدال بعد اطلاع» لسبب غير تغيّر النسخة أو الصلاحية أو السياسة وغير سحب الإذن. وحكم الأسباب المستثناة في العقدين، ومآل السطح المفتوح عند سحب الإذن في `DD-AC-10` و`DD-RT-SCOPE-CHANGE` عند تفعيل `R4`. وتفصيله في §(ر-3). ويُعرض السؤال عند ترقية `admin.actions` وعند ترقية `admin.record_types`.
   3. **الأعداد:** كما في الملحق السابق. لم يُمسّ عقد.
 - **يُعرض على المراجع المستقل:** (15) تصنيف البند 33 `COMPLETE` لتسجيل المخالفة وتصويب سجلها، مع بقاء عدم الامتثال مكتوباً فيه. (16) سؤال حوار النزاع بلا تبعية، فلا يحمله `MIG-T01`، ولا يذكره صف `Phase Exit Review` في §(ل-2). فإن بلغ `R3` المراجعة قبل ترقية العقدين لم يستدعه صف منها. ولم يُعالَج هنا: الأمر يمنع إنشاء تبعية أو موعد له.
+- **الحالة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)` · Draft بلا Ready ولا موافقة ولا دمج · `R3` لم تُغلق
+
+## Handoff H-0046
+> **R3 — مواءمة توليد الاستعلامات (‏`OD-R3-QUERY-1` · `ADR-0041`).** يُقرأ بعد `H-0045` ولا يعدّله. **لا أثر نافذاً له قبل أن يصير على `origin/main` بدمج مخوّل.**
+> **تحقُّق ترقيم:** `H-0046` و`ADR-0041` و`OD-R3-QUERY-1` و`QRY-T01`..`QRY-T03` لم تكن مستعملة في الفروع المنشورة ولا في رسائل الالتزامات قبل هذه الدفعة.
+
+- **date:** 2027-01-01 (دبي)
+- **phase:** `R3` — **`ACTIVE — SPECIFICATION ONLY`**، ولم تُغلق
+- **task:** أمر المالك `AQLORA-R3-QUERY-ALIGNMENT` — مواصفات فقط على `L1`، طلب واحد Draft، بلا دمج ولا Ready
+- **goal:** قرار معماري واحد يقنّن `MDA-20261228`: النموذج يقترح، والخادم يولّد الاستعلام من تعريف معتمد وينفّذه، فيصير تأليف عقدَي RAR-001 [19] و[20] ممكناً على نص لا يخالفه
+- **base:** `main` عند دمج PR #27 = `1ebe6b19be747f75130c296df6ebfe199642e745`، وتُحقِّق من أبويه ومن تطابق شجرته مع الأب الثاني ومن خلو GitHub من طلب مفتوح
+- **completed:**
+  1. **`ADR-0041`** بحقول D15 العشرة: أدوار النموذج والخادم · المسار بحسب العملية · تعريف القراءة التحليلية ومالكه · طريق الاستدعاء لكل واجهة · الإذن والاستيضاح والرفض · قيود التنفيذ · التدقيق · العرض.
+  2. **الكتالوج** ‏`2.1 ⇒ 2.2`: صف القدرة في §9، وأحداث القراءة في §11. و§10 بلا مساس.
+  3. **المنهجية** ‏`2.1 ⇒ 2.2`: صفّا `database-generation` و`sql-agent` في §7. وصف `chat` و§8 بلا مساس.
+  4. **`OD-R3-QUERY-1`** في `open-decisions.md` (‏`4.8 ⇒ 4.9`): القرارات الستة، وإجابات الأسئلة الستة والمواضع 14–16، والاختبار على الورق، وثلاثة نقول بحقول §3.4 الثلاثة عشر. وأسطر إحالة مؤرَّخة في المواضع المتأثرة، بلا تعديل صف سابق.
+  5. صف القرار في سجل الـADR (‏`1.11 ⇒ 1.12`)، وصفه في مصفوفة التتبع، والفهرس.
+- **الحالة المكتوبة:** `Accepted — EFFECTIVE UPON AUTHORIZED MERGE`. وهي مشروطة: لا يُعد القرار نافذاً قبل الدمج المخوّل
+- **not completed (مقصود):** لا عقد [19] ولا [20] ولا كتالوج أحداث موحد [35] (`QRY-T01`) · لا صياغة لـFR-6.5 (`QRY-T02`) · لا تعديل لـ`ui/**` ولا `contracts/**` ولا `phases/**` · لا حسم لقرارات سياق المحادثة ولا لوضع العرض
+- **files changed (ثمانية، أحدها جديد):** `decisions/adr/ADR-0041-governed-query-generation.md` (جديد) · `catalogs/Feature_Technical_Architecture_Catalog.md` · `methodology/Spec_Driven_Modular_Monolith_Methodology.md` · `decisions/adr/README.md` · `traceability/TRACEABILITY_MATRIX.md` · `decisions/open-decisions.md` · `handoff/handoff.md` (سطر الاستئناف وهذا المدخل) · `INDEX.md`
+- **decisions:** القرارات الستة لـSA كما في `OD-R3-QUERY-1` (ب). وما اشتقه المنفّذ من مصادره مذكور هناك في تسعة بنود، ولا يُنسب إلى SA
+- **risks:** (1) قراءة القبول المشروط نفاذاً، أو القرار دليلَ تنفيذ. (2) تأليف العقدين قبل الدمج. (3) استنتاج قرارات السياق الأربعة من أمثلة المالك. (4) عرض ينفَّذ بصلاحية مالكه: نتيجته ملزمة في `ADR-0041` §6-2 وآليته في `QRY-T02`. (5) الدفعة تمس مسارات محمية (`decisions/**` و`methodology/**` و`INDEX.md`): لا دمج إلا بشروط `ADR-0033` بند 10. (6) `main` بلا حماية فرع (`OPS28-01`)
+- **tests:** لا بوابات برمجية ولا CI في هذا المستودع، ولا يُحسب غيابها نجاحاً. فحوص قراءة آلية خارج المستودع على النص النهائي، وأوامرها ونتائجها وبصماتها في تقرير التنفيذ: الفرق ثمانية ملفات أحدها جديد · `git diff --check` نظيف · UTF-8 بلا BOM وLF · حقول D15 العشرة · لا قدرة نموذج باسم توليد SQL في الكتالوج §9 · §10 والمنهجية §8 وصف `chat` مطابقة للأساس بايتاً · الاعتماد المضاف هابط، ولا دورة في 36 وحدة · الروابط والمسارات قائمة · لا مخالف جديد في أعمدة الجداول · الصفوف السابقة في `open-decisions.md` محفوظة عدا سطر الإصدار · أرقام الأسطر المُحال إليها في الملفات المعدَّلة لم تنزح · الجرد A وB بالهوية 51، و`run.list` و`runs.list` معرّفان مختلفان · 25 بطاقة · 5 `Candidate` · 0 `Approved`، مطابقة للأساس · الفهرس 163 صفاً و164 ملفاً، و`EC-3 = 164/164` · لا سر ولا رابط جلسة ولا معرّفها
+- **الاختبار على الورق:** خمس حالات في `OD-R3-QUERY-1` (هـ): بحث عادي · تحليل لنوع واحد · فقدان التعريف · تعطّل النموذج · رفض التوسيع. **قراءة نص، لا تنفيذ**
+- **القراءة النقدية:** قارئ مساعد للقراءة فقط، في جولتين، ولم تكن قراءته معزولة عن مسودة السجل. كشف مواضع يحتمل فيها النص سلوكين، فعولجت أو أُحيلت بموعدها. ولم تُعرض عليه الصيغة الأخيرة. الخلاصة ومآلها في `OD-R3-QUERY-1` (هـ). **وليست مراجعة مستقلة**
+- **المراجعة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)`. وجلسة التنفيذ لا تراجع هذه الدفعة ولا تدمجها
+- **ما يُعرض على المراجع المستقل:** (1) البنود التسعة المشتقة في `OD-R3-QUERY-1` (ب)، وأولها اسم `sql_query_denied`. (2) أن طريق الاستدعاء يتحقق بالمنسّق القائم بلا تعديل لصف `chat`، مع أن المنسّق بلا صف في المنهجية §7. (3) انحراف ترتيب الاستبعاد في بحوث التحضير، المسجَّل في (د). (4) البندان 2 و3 من `QRY-T03`: عيبان سابقان في المنهجية §7 والكتالوج §5 لم يُمسّا
+- **next step:** مراجعة مستقلة للرأس النهائي ⇒ `APPROVE` ⇒ أمر مالك منفصل بشأن الدمج ⇒ وكيل دمج ثالث مستقل. **وأول عمل في هذا المسار بعد النفاذ:** أمر تأليف `QRY-T01`، ويعتمد على نفاذ `ADR-0041`، وللجزء المتأثر بالسياق على نص قرارات `REQ28-15` الأربعة من SA. **ولا ينتظره** إعداد البطاقات الـ26 ولا أمر التأليف الجماعي وعيّنته
+- **do not touch:** `H-0045` وما قبله · العقود الخمسة والقالب والقاموس · `ADR-0039` و`ADR-0040` · `constitution.md` · `AUTHORITY.md` · `ui/**` · `phases/**` · مستودعا المنصة و`aql` · شروط التجميد و`FP-0001`
+- **notes for next agent:** ابدأ بـ§9.1 من نموذج الوكلاء، ثم `OD-R3-QUERY-1` (ز): نقطة الاستئناف. عند [19] و[20] استدعِ معهما `N15` و`N28` و`PL28-20` و`PL28-21` وحصة القراءة من [35]، وراعِ قرار R1 للدمج داخل عقود الشاشات، واعرض موضعهما داخل `ws.main` على SA في أمر التأليف. واطلب نص القرارات الأربعة عند أول جزء متأثر أو قبل عقد `ws.main`، أيهما أسبق. ومثال «إجازات أحمد» ثم «المرضية فقط» لا يقوم مقامه. و`PL28-VIEW` بموعده
+
+**السجل الحاكم السابق للدمج — PR #28** (‏`ADR-0033` بند 10-(ز) وبند 12 · `methodology/agent-execution-model.md` §18.2-8)
+
+> أُضيف في الالتزام الثاني المخطَّط بعد قراءة رقم الطلب من GitHub، وليس تصحيحاً. ثم زيد فيه حقل أمر التصحيح الأول، وضُبط سطر `Mergeability` على حاله. والنص نفسه مثبَّت في `decisions/open-decisions.md` → `OD-R3-QUERY-1` (ط). **وهو سجل PR #28 وحده.**
+
+- **actual PR number:** **`#28`** (Draft، قاعدته `main`، وفرعه `claude/loving-hamilton-z9m0k3`) — مُلتقَط من GitHub. ولا موافقة سُجّلت ولا دمج وقع
+
+```text
+Authorization Principal       = Owner (SA)
+Owner Order Reference         = AQLORA-R3-QUERY-ALIGNMENT — Owner order for query generation alignment only
+                                (specification only, L1, one draft PR, no merge, no Ready)
+Owner Decision Date           = 2027-01-01 (Asia/Dubai)
+Correction Order Reference    = AQLORA-R3-PR28-CORRECTION-1 (Owner, 2027-01-01, Asia/Dubai)
+                                (first bounded correction of this same draft PR, within the order
+                                above, after the independent review of head 5de196e; does not
+                                replace the order above; no merge authority)
+Repository                    = sa4devops/local-rag-enterprise-specs
+PR                            = #28 (Draft)
+Source Branch                 = claude/loving-hamilton-z9m0k3
+Target Branch                 = main
+Base SHA                      = 1ebe6b19be747f75130c296df6ebfe199642e745
+Predecessor Merge             = PR #27
+Commit Model                  = 2 planned linear commits: content, then this record;
+                                ordinary linear corrective commits allowed;
+                                no amend, rebase, squash or force-push
+Permitted Scope               = decisions/adr/ADR-0041-governed-query-generation.md (new)
+                                catalogs/Feature_Technical_Architecture_Catalog.md
+                                                             (header; section 9 capability row and note;
+                                                              section 11 read events)
+                                methodology/Spec_Driven_Modular_Monolith_Methodology.md
+                                                             (header; section 7 rows database-generation
+                                                              and sql-agent)
+                                decisions/adr/README.md      (header; row ADR-0041)
+                                traceability/TRACEABILITY_MATRIX.md (version line; row ADR-0041)
+                                decisions/open-decisions.md  (header; dated referral lines;
+                                                              section OD-R3-QUERY-1)
+                                handoff/handoff.md           (resume pointer; entry H-0046)
+                                INDEX.md                     (header; affected rows; total)
+Author Roles                  = Specification Architect and Execution Agent: the authoring session,
+                                by delegation; it does not review or merge this batch
+Required Review Actor         = Independent reviewer/session that did not author this
+                                batch and did not push commits to this branch
+Required Review Result        = APPROVE on the final head, compared against main
+Authorized Execution Actor    = Owner-Authorized Independent Merge Agent
+                                (third session: not author and not reviewer),
+                                only after a later, separate Owner merge order
+Expected Technical Credential = GitHub token for account sa4devops used by the agent environment
+Credential Statement          = The technical account sa4devops is NOT evidence of manual Owner execution
+Merge Method                  = merge commit
+Gates                         = NOT ASSUMED PASSED — no software gates exist in this repository
+Mergeability At Record Time   = NOT AUTHORIZED — Draft; no independent approval; no Owner merge order
+Pending Merge SHA — assigned automatically by Git
+```
+
+**نصّ رسالة Merge Commit المتوقَّع — مثبَّتٌ حرفياً:**
+
+```text
+Merge PR #28 — R3 — Governed query generation: ADR-0041, catalog and methodology alignment
+
+Governance record: OD-R3-QUERY-1 · ADR-0041 · H-0046
+Executed by Owner-Authorized Independent Merge Agent.
+Technical account sa4devops is not evidence of manual Owner execution.
+```
+
+قواعد المطابقة في `OD-R3-QUERY-1` (ط). والرأس النهائي لا يُثبَّت في أي ملف. وتفويض الدمج غير ممنوح بهذا الأمر.
+
+```text
+SELF_REVIEW_ONLY
+NOT_INDEPENDENT_REVIEW
+DOES_NOT_SATISFY_ADR-0033 §10(c)
+```
+
+**‏Δ 2027-01-01 — ملحق تصحيح أول داخل PR #28 نفسه — لا مدخل handoff جديد**
+
+- **السند:** أمر المالك `AQLORA-R3-PR28-CORRECTION-1`، ضمن `AQLORA-R3-QUERY-ALIGNMENT`. لا يحل محله ولا يمنح سلطة دمج. والسجل في `OD-R3-QUERY-1` (ي).
+- **الرأس السابق:** `5de196e9b587bc04bfcb979f81d3185f78792d91`، ونتيجة المراجعة المستقلة عليه كما ينقلها الأمر `REQUEST CHANGES` بنتيجتين `F1` و`F2`. ولم تُسجَّل على GitHub. والأساس بلا تغيير.
+- **ما تغيّر في النصوص:** `ADR-0041` في §1 و§3 و§4 و§5 و§7 وما يتبعها في المخاطر والانتقال والحالة · الكتالوج §11، فقرة القراءة التحليلية وحدها · `OD-R3-QUERY-1`: القسم (ي)، وعلامات في (ب) و(هـ) و(و)، والبند 6 من `QRY-T02`، وسجل ما قبل الدمج · وهنا: السجل نفسه وهذا الملحق · صف `handoff` في `INDEX.md`. والمنهجية وسجل الـADR ومصفوفة التتبّع بلا تغيير، وكذلك الإصدارات والأعداد والاعتمادات.
+- **ما يلزم الوكيل التالي معرفته:**
+  1. **`F1`:** التحقق الحتمي الخادمي من الإذن والنطاق والإصدار، ومن الاقتراح ومدخلاته ومحدّداته ومراجعه مقابل المخطط وقواعد الأعمال السارية، **قبل التوليد ثم مباشرة قبل كل تنفيذ**. وتغيّر الإصدار يُبطل الاستعلام، ولا ينتقل الاقتراح تلقائياً. والمعنى الذي لا يثبت يلزمه استيضاح أو طلب جديد. وهذا يحل محل ما في الاشتقاق (8).
+  2. **`F2`:** `sql_query_denied` مرة واحدة عند قرار الرفض النهائي، بنص واحد في الكتالوج §11 والقرار. والاستيضاح وعدم مطابقة كيان مسمّى ليسا رفضاً. وهذا يقيّد الاشتقاق (1).
+  3. **طلب `reports`** عليه التحقق نفسه، ويعود السبب إليه لا إلى المنسّق. وما يفعله بعده في `QRY-T02` البند 6.
+  4. **القواعد الخادمية** المعلنة خارج التعريف: موضعها ومجموعتها ومعيار قبولها في `OD-RAR-05` و`REQ28-04`، ولم تُحسم.
+  5. **الحصيلة:** لقطة (و) باقية `13 = 8 + 5 + 0`. ونتيجة التصحيح منفصلة في (ي-5): `15 = 10 + 5 + 0`.
+- **يُعرض على المراجع المستقل:** (5) الصياغات الثلاث المشتقة في (ي-2)، البنود 10 إلى 12. (6) تصنيف `F1` و`F2` `COMPLETE` عملَ منفّذ، مع بقائهما بلا إغلاق حتى يصدر حكم المراجعة.
+- **next step:** مراجعة مستقلة كاملة للرأس الجديد مقابل `main`، ثم أمر دمج منفصل من SA لوكيل ثالث
 - **الحالة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)` · Draft بلا Ready ولا موافقة ولا دمج · `R3` لم تُغلق
