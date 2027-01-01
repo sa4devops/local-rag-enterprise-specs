@@ -186,7 +186,7 @@ If a screen contains dense enterprise data, the responsive design must preserve 
 - **متى إلى Renderer:** N/A مباشرةً؛ التعريف يولّد شاشات Renderer.
 - **يجب أن يراه Stitch:** قائمة أنواع وهمية بعناوين عربية · Builder بشريط حالة واحد نشط · tab «الحقول» مفتوحاً · حقلين وهميين فقط.
 - **يجب ألا يراه Stitch:** كتلة WYSIWYG بصرية «drag &amp; drop» كأنها low-code استهلاكي · شعار Builder تجاري.
-- **الحالات المطلوبة:** default · loading · empty · error (Validation فاشل بدورات) · disabled (تفعيل قبل اعتماد · **Δ 2027-01-01:** رابط «فتح توثيق التوليد» لتعريف بلا معرّف ثابت، بسببه) · confirmation (اعتماد) · approval (بانتظار المعتمِد) · success · failed · audit-visible (drawer «سلسلة تعريف»).
+- **الحالات المطلوبة:** default · loading · empty · error (Validation فاشل بدورات) · disabled (تفعيل قبل اعتماد · **Δ 2027-01-01:** رابط «فتح توثيق التوليد» لتعريف بلا معرّف ثابت، وأيٌّ من الرابطين حين يتعذّر صون تعديلات لم تُحفظ، كلٌّ بسببه) · confirmation (اعتماد) · approval (بانتظار المعتمِد) · success · failed · audit-visible (drawer «سلسلة تعريف»).
 
 ---
 
