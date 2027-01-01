@@ -4711,3 +4711,76 @@ DOES_NOT_SATISFY_ADR-0033 §10(c)
 3. لا يحسم `(ز-2)` ولا `CRD-G1`..`CRD-G13` ولا `RV22-05` ولا أي `PL28`.
 4. لا يثبت بفحص نص البطاقات سلوك تطبيق، ولا يُعدّ غياب CI نجاحاً.
 5. **الحالة الحاكمة بلا مساس:** `R3` **`ACTIVE — SPECIFICATION ONLY`** · `R4`/`R5` **`NOT_ACTIVATED`** · `FP-0001` **`BLOCKED`** · `OD-FP-0001-FREEZE` **`ACTIVE`** · 51 شاشة · 51 بطاقة على هذا الفرع · 5 `Candidate` · 0 `Approved`.
+
+### (ي) السجل الحاكم السابق للدمج — PR #29 (‏`ADR-0033` بند 10-(ز) وبند 12 · `methodology/agent-execution-model.md` §18.2-8)
+
+> أُضيف في الالتزام الأخير المخطَّط بعد قراءة رقم الطلب من GitHub، وليس تصحيحاً. **وهو سجل PR #29 وحده، لجزأي الأمر معاً**: لا يرث من طلب سابق تفويضاً ولا مراجعة ولا نتيجة. والنص نفسه مثبَّت في `handoff/handoff.md` المدخل `H-0047`.
+
+```text
+Authorization Principal       = Owner (SA)
+Owner Order Reference         = AQLORA-R3-SIBLINGS-AND-CARDS — Owner order in two consecutive parts:
+                                AQLORA-R3-SIBLING-BOUNDARIES, then AQLORA-R3-BEHAVIOR-CARDS-26
+                                (specification only, L1, one draft PR, no merge, no Ready)
+Owner Decision Date           = 2027-01-01 (Asia/Dubai)
+Repository                    = sa4devops/local-rag-enterprise-specs
+PR                            = #29 (Draft)
+Source Branch                 = claude/hopeful-goldberg-6zp9ml
+Target Branch                 = main
+Base SHA                      = fd641ef8d78320f8f828ee8a964f234a8450afe8
+Predecessor Merge             = PR #28
+Commit Model                  = linear commits: part one, the ten-field rule, corrections to
+                                part one, cards 26-51, then this record;
+                                ordinary linear corrective commits allowed;
+                                no amend, rebase, squash or force-push
+Permitted Scope               = Part one:
+                                ui/UI_SCREEN_INVENTORY.md    (header; table B notes of four rows)
+                                ui/UI_SCREEN_BEHAVIOR_CARDS.md (header; card 11, tab places only)
+                                ui/UI_PROGRESSIVE_DISCLOSURE.md (header; section 5.5, builder line)
+                                contracts/screens/admin.record_types.md
+                                                             (affected places; stays Candidate)
+                                decisions/open-decisions.md  (header; dated referral lines;
+                                                              section OD-R3-SIBLINGS-1)
+                                Part two:
+                                ui/UI_SCREEN_BEHAVIOR_CARDS.md (header; reading rules; cards 1 and 8;
+                                                              cards 26-51)
+                                decisions/open-decisions.md  (header; dated referral lines;
+                                                              section OD-R3-CARDS-1)
+                                Both parts:
+                                handoff/handoff.md           (resume pointer; entry H-0047)
+                                INDEX.md                     (header; affected rows)
+                                No new file
+Author Roles                  = Specification Architect and Execution Agent: the authoring session,
+                                by delegation; it does not review or merge this batch
+Required Review Actor         = Independent reviewer/session that did not author this
+                                batch and did not push commits to this branch
+Required Review Result        = APPROVE on the final head, compared against main
+Authorized Execution Actor    = Owner-Authorized Independent Merge Agent
+                                (third session: not author and not reviewer),
+                                only after a later, separate Owner merge order
+Expected Technical Credential = GitHub token for account sa4devops used by the agent environment
+Credential Statement          = The technical account sa4devops is NOT evidence of manual Owner execution
+Merge Method                  = merge commit
+Gates                         = NOT ASSUMED PASSED — no software gates exist in this repository
+Mergeability At Record Time   = NOT AUTHORIZED — Draft; no independent approval; no Owner merge order
+Pending Merge SHA — assigned automatically by Git
+```
+
+**نصّ رسالة Merge Commit المتوقَّع — مثبَّتٌ حرفياً:**
+
+```text
+Merge PR #29 — R3 — Builder sibling boundaries and behavior cards 26–51
+
+Governance record: OD-R3-SIBLINGS-1 · OD-R3-CARDS-1 · H-0047
+Executed by Owner-Authorized Independent Merge Agent.
+Technical account sa4devops is not evidence of manual Owner execution.
+```
+
+**قواعد المطابقة** كما في السجلات السابقة: تُقارن بعد توحيد نهايات الأسطر إلى `LF` وحذف المسافات الطرفية والأسطر الفارغة الزائدة في البداية والنهاية، ولا يُسمح باختلاف كلمة ولا ترتيب سطر. واختلافٌ بعد التطبيع ⇒ `MERGE RECEIPT MISMATCH` ⇒ لا دمج.
+
+**الرأس النهائي لا يُثبَّت في أي ملف**: يُؤخذ من مخرج المراجعة المستقلة ومن الأب الثاني للـMerge Commit (‏`ADR-0033` بند 11 وبند 12-(ج)). **وتفويض الدمج غير ممنوح بهذا الأمر**، ويصدر بأمر مالك مستقل يثبّت رقم الطلب والرأس المتوقَّع والقاعدة. ولا موافقة سُجّلت ولا دمج وقع. ولا تحديث مستودعياً بعد الدمج.
+
+```text
+SELF_REVIEW_ONLY
+NOT_INDEPENDENT_REVIEW
+DOES_NOT_SATISFY_ADR-0033 §10(c)
+```
