@@ -3,7 +3,7 @@
 > **Version:** 1.1 (Δ 2026-07-11: توضيح اتفاقية الأرشفة وترتيب القراءة — تحسين للآلية القائمة لا نظام موازٍ) · **Status:** Current / Accepted · **Date:** 2026-07-11 (الأصل 2026-07-02) · **Authority:** ينفّذ Methodology §14.
 > **القواعد:** لا تُغلق أي جلسة/مهمة/مرحلة دون تعبئة إدخال كامل هنا · يُؤرشف الإدخال السابق في `handoff/archive/` بتاريخه · الوكيل التالي **يقرأ هذا الملف قبل أي عمل** ويحترم قائمة «Do not touch» حرفياً · إن كانت المتطلبات غامضة: يسأل ولا يكتب.
 > **اتفاقية التشغيل (Δ 2026-07-11):** هذا الملف هو **السجل المتجدد الوحيد** (الإدخالات H-NNNN تتراكم فيه) · عند **إغلاق كل مرحلة تنفيذية** تُؤخذ لقطة مؤرشفة باسم `handoff/archive/PHASE_N_HANDOFF-YYYY-MM-DD.md` · **ترتيب القراءة:** آخر إدخال أولاً ثم الأقدم عند الحاجة فقط — ولا يُنشأ أي نظام handoff موازٍ.
-> **الاستئناف (Δ 2026-12-28):** قبل أي إجابة أو خطة تعتمد على حالة المشروع طبّق `methodology/agent-execution-model.md` §9.1. والمستحق قبل كل بوابة في `decisions/open-decisions.md` → `AQLORA-RESUME-NOTES-20261228` §(ز). (Δ 2026-12-29: وما بعد `UI-4` في `OD-R3-UI-4` §(و)، نافذٌ مع دمجه.) (Δ 2026-12-30: وما بعد `UI-5` في `OD-R3-UI-5` §(ط)، نافذٌ مع دمجه.) (Δ 2026-12-30: وما بعد ترحيل العقود الخمسة في `OD-R3-MIGRATE-1` §(ل)، نافذٌ مع دمجه.) (Δ 2026-12-31: **ما يُعرض على SA عند كل مناسبة** — التأليف الجماعي والبطاقات وترقية العقود ومراجعة الخروج — في `OD-R3-MIGRATE-1` §(ل-2)، واتجاهات المالك `MIG-D1`..`MIG-D5` في §(ك-2)، نافذةٌ مع دمجه.) (Δ 2027-01-01: وما بعد مواءمة توليد الاستعلامات في `OD-R3-QUERY-1` (ز)، نافذٌ مع دمجه.)
+> **الاستئناف (Δ 2026-12-28):** قبل أي إجابة أو خطة تعتمد على حالة المشروع طبّق `methodology/agent-execution-model.md` §9.1. والمستحق قبل كل بوابة في `decisions/open-decisions.md` → `AQLORA-RESUME-NOTES-20261228` §(ز). (Δ 2026-12-29: وما بعد `UI-4` في `OD-R3-UI-4` §(و)، نافذٌ مع دمجه.) (Δ 2026-12-30: وما بعد `UI-5` في `OD-R3-UI-5` §(ط)، نافذٌ مع دمجه.) (Δ 2026-12-30: وما بعد ترحيل العقود الخمسة في `OD-R3-MIGRATE-1` §(ل)، نافذٌ مع دمجه.) (Δ 2026-12-31: **ما يُعرض على SA عند كل مناسبة** — التأليف الجماعي والبطاقات وترقية العقود ومراجعة الخروج — في `OD-R3-MIGRATE-1` §(ل-2)، واتجاهات المالك `MIG-D1`..`MIG-D5` في §(ك-2)، نافذةٌ مع دمجه.) (Δ 2027-01-01: وما بعد مواءمة توليد الاستعلامات في `OD-R3-QUERY-1` (ز)، نافذٌ مع دمجه.) (Δ 2027-01-01: وما بعد ربط الشاشات الشقيقة والبطاقات الـ26 في `OD-R3-CARDS-1` (ح)، وآخر مدخل `H-0047` ومعه ثلاثة ملاحق تصحيح 2027-01-02، نافذٌ مع دمجه.)
 
 ## القالب (يُنسخ لكل إدخال)
 ```
@@ -1871,5 +1871,172 @@ DOES_NOT_SATISFY_ADR-0033 §10(c)
   4. **القواعد الخادمية** المعلنة خارج التعريف: موضعها ومجموعتها ومعيار قبولها في `OD-RAR-05` و`REQ28-04`، ولم تُحسم.
   5. **الحصيلة:** لقطة (و) باقية `13 = 8 + 5 + 0`. ونتيجة التصحيح منفصلة في (ي-5): `15 = 10 + 5 + 0`.
 - **يُعرض على المراجع المستقل:** (5) الصياغات الثلاث المشتقة في (ي-2)، البنود 10 إلى 12. (6) تصنيف `F1` و`F2` `COMPLETE` عملَ منفّذ، مع بقائهما بلا إغلاق حتى يصدر حكم المراجعة.
+- **next step:** مراجعة مستقلة كاملة للرأس الجديد مقابل `main`، ثم أمر دمج منفصل من SA لوكيل ثالث
+- **الحالة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)` · Draft بلا Ready ولا موافقة ولا دمج · `R3` لم تُغلق
+
+## Handoff H-0047
+> **R3 — حدود الشاشات الشقيقة للباني، ثم بطاقات السلوك الـ26 (‏`OD-R3-SIBLINGS-1` · `OD-R3-CARDS-1`).** يُقرأ بعد `H-0046` ولا يعدّله. **لا أثر نافذاً له قبل أن يصير على `origin/main` بدمج مخوّل.**
+> **تحقُّق ترقيم:** `H-0047` و`OD-R3-SIBLINGS-1` و`OD-R3-CARDS-1` و`CRD-T01` و`CRD-T02` لم تكن مستعملة في الفروع المنشورة ولا في رسائل الالتزامات قبل هذه الدفعة.
+
+- **date:** 2027-01-01 (دبي)
+- **phase:** `R3` — **`ACTIVE — SPECIFICATION ONLY`**، ولم تُغلق
+- **task:** أمر المالك `AQLORA-R3-SIBLINGS-AND-CARDS` بجزأيه: `AQLORA-R3-SIBLING-BOUNDARIES` ثم `AQLORA-R3-BEHAVIOR-CARDS-26` — مواصفات فقط على `L1`، طلب واحد Draft، بلا دمج ولا Ready
+- **goal:** أن يقرأ مؤلف العقود من يملك كل عملية بين الباني وشاشاته الشقيقة، وأن تحمل كل شاشة من الـ51 بطاقة بقاعدة واحدة
+- **base:** `main` عند دمج PR #28 = `fd641ef8d78320f8f828ee8a964f234a8450afe8`، وتُحقِّق من أبويه ومن تطابق شجرته مع الأب الثاني ومن خلو GitHub من طلب مفتوح
+- **completed:**
+  1. **الربط:** «الحقول» هو `admin.fields` داخل الباني، وتُحفظ ضمن حفظ التعريف. و«التنقّل» و«التوثيق» مدخلان لا يحمّلان ولا يحفظان. و`admin.navigation` تملك العناصر وحدثها، و`admin.generation_docs` تملك قراءة التاريخ. في الجرد B (ملاحظات أربعة صفوف) وبطاقة 11 و`ui/UI_PROGRESSIVE_DISCLOSURE.md` §5.5.
+  2. **عقد `admin.record_types`** ‏`0.3 ⇒ 0.4`، ويبقى `Candidate`: §3-ح الجديد، ومحتوى التبويب النشط في §3-د (9)، وشرط كل رابط، وصف `field.add/edit` في §5-أ. والمفتوح في §7-أ 24 بعد 27.
+  3. **قاعدة الحقول العشرة** في «قواعد قراءة»، وتصحيحا البطاقتين 1 و8.
+  4. **البطاقات 26–51:** صارت 51 بطاقة لـ51 شاشة.
+  5. **`OD-R3-SIBLINGS-1`** و**`OD-R3-CARDS-1`** في `open-decisions.md` (‏`4.9 ⇒ 5.0`)، وأسطر إحالة مؤرَّخة في المواضع المتأثرة، بلا تعديل صف سابق.
+- **not completed (مقصود):** لم يُؤلَّف عقد من الثلاثة ولا غيرها، ولا ترقية · لا حسم لـ`(ز-2)` ولا لـ`RV22-05` ولا لـ`MIG-D1`..`MIG-D4` · ما لا سند له في البطاقات مسجَّل طلب قرار `CRD-G1`..`CRD-G13`، لا سلوكاً ولا `N/A` (صارت `CRD-G1`..`CRD-G23`: الملحق أدناه)
+- **files changed (سبعة، لا جديد فيها):** `ui/UI_SCREEN_INVENTORY.md` · `ui/UI_SCREEN_BEHAVIOR_CARDS.md` · `ui/UI_PROGRESSIVE_DISCLOSURE.md` · `contracts/screens/admin.record_types.md` · `decisions/open-decisions.md` · `handoff/handoff.md` (سطر الاستئناف وهذا المدخل) · `INDEX.md`
+- **decisions:** قرارات SA في (ب) من القسمين. وما اشتقه المنفّذ من مصادره مذكور في كلٍّ منهما ببنوده، ولا يُنسب إلى SA
+- **risks:** (1) قراءة إغلاق تبعيات الربط إغلاقاً لتبعيات الباني كلها، أو قراءة الفحص النصي دليلَ سلوك. (2) تعميم إذن ملاحظات الجرد على تعديل آخر. (3) تصميم موضع يحمل رمز نقص قبل حسمه. (4) عدّ العقود الثلاثة منجزة لاكتمال بطاقاتها. (5) الدفعة تمس مسارات محمية (`decisions/**` و`contracts/**` و`INDEX.md`): لا دمج إلا بشروط `ADR-0033` بند 10. (6) `main` بلا حماية فرع (`OPS28-01`)
+- **tests:** لا بوابات برمجية ولا CI في هذا المستودع، ولا يُحسب غيابها نجاحاً. فحوص قراءة آلية خارج المستودع على النص النهائي، وأوامرها ونتائجها وبصماتها في تقرير التنفيذ: الفرق سبعة ملفات لا جديد فيها · `git diff --check` نظيف · UTF-8 بلا BOM وLF · الجدول A مطابق للأساس، والفرق في B أربع خلايا `notes` · A وB والبطاقات 51 معرّفاً متساوية ومتفرّدة · الحقول العشرة في كل بطاقة · `surfaces[]` و§1 و§2 من العقد مطابقة للأساس · لكل بند ترتيب صفه في §3-و · لا مسار جديد ولا نوع سطح · 5 `Candidate` و0 `Approved` · `OD-R3-QUERY-1` و`H-0046` محفوظان · الفهرس 163 صفاً و164 ملفاً، و`EC-3 = 164/164` · لا سر ولا رابط جلسة ولا معرّفها
+- **القراءة النقدية:** قارئ مساعد للقراءة فقط، في جولة واحدة قبل التزام البطاقات. وجد مواضع تسمح ببنائين مختلفين، اثنان منها في الربط، فصُحّحت أو صار لها رمز نقص. ولم تُعرض عليه الصيغة الأخيرة. الخلاصة ومآلها في `OD-R3-CARDS-1` (و). **وليست مراجعة مستقلة**
+- **المراجعة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)`. وجلسة التنفيذ لا تراجع هذه الدفعة ولا تدمجها
+- **ما يُعرض على المراجع المستقل:** (1) الصياغات المشتقة: ثمانٍ في `OD-R3-SIBLINGS-1` (ب)، وسبع في `OD-R3-CARDS-1` (ب). (2) حسم أربعة اختلافات بالرتبة في من يصل إلى البطاقات 38 و49 و50 و51، وبقاء النصوص الأدنى في `CRD-T02` (صُحّح: الملحق أدناه). (3) بقاء الجرد على الإصدار 1.4 مع Δ في ترويسته. (4) انزياح ثلاث إحالات بأرقام أسطر بفصل حقل بطاقة 8
+- **next step:** مراجعة مستقلة للرأس النهائي ⇒ `APPROVE` ⇒ أمر مالك منفصل بشأن الدمج ⇒ وكيل دمج ثالث مستقل. **وأول عمل بعد النفاذ:** التحضير لأمر التأليف الجماعي وعيّنته (`OD-R3-MIGRATE-1` §(ل-2))، ويعتمد على `RV22-05`. **وتدخل العيّنةَ العقودُ الثلاثة** `admin.fields` و`admin.navigation` و`admin.generation_docs`
+- **do not touch:** `H-0046` وما قبله · `OD-R3-QUERY-1` · القالب والقاموس والعقود الأربعة الأخرى · `constitution.md` · `AUTHORITY.md` · `methodology/**` · `phases/**` · `traceability/**` · مستودعا المنصة و`aql` · شروط التجميد و`FP-0001`
+- **notes for next agent:** ابدأ بـ§9.1 من نموذج الوكلاء، ثم `OD-R3-CARDS-1` (ح). ولمؤلف العقود الثلاثة: مواضع الربط الأربعة بأسنادها في `OD-R3-SIBLINGS-1` (ج)، ونقصها في (ز)، وحالات القبول في (هـ). واحمل مع كل عقد صفوف `OD-R3-CARDS-1` (ك-4) التي تخصه مع رموز بطاقته، ولا تكتفِ بالرموز (ملحق التصحيح الثاني أدناه). و`runs.list` (تشغيلات، بطاقة 46) غير `run.list` (سجلات، بطاقة 2)
+
+**السجل الحاكم السابق للدمج — PR #29** (‏`ADR-0033` بند 10-(ز) وبند 12 · `methodology/agent-execution-model.md` §18.2-8)
+
+> أُضيف في الالتزام الأخير المخطَّط بعد قراءة رقم الطلب من GitHub، وليس تصحيحاً. والنص نفسه مثبَّت في `decisions/open-decisions.md` → `OD-R3-CARDS-1` (ي). **وهو سجل PR #29 وحده.**
+
+- **actual PR number:** **`#29`** (Draft، قاعدته `main`، وفرعه `claude/hopeful-goldberg-6zp9ml`) — مُلتقَط من GitHub. ولا موافقة سُجّلت ولا دمج وقع
+
+```text
+Authorization Principal       = Owner (SA)
+Owner Order Reference         = AQLORA-R3-SIBLINGS-AND-CARDS — Owner order in two consecutive parts:
+                                AQLORA-R3-SIBLING-BOUNDARIES, then AQLORA-R3-BEHAVIOR-CARDS-26
+                                (specification only, L1, one draft PR, no merge, no Ready)
+Owner Decision Date           = 2027-01-01 (Asia/Dubai)
+Correction Order Reference    = AQLORA-R3-PR29-CORRECTION-1 (Owner, 2027-01-02, Asia/Dubai)
+                                (first bounded correction of this same draft PR, within the order
+                                above, after the independent review of head c8483b1; does not
+                                replace the order above; no merge authority)
+Second Correction Order Ref.  = AQLORA-R3-PR29-CORRECTION-2 (Owner, 2027-01-02, Asia/Dubai)
+                                (second bounded correction of this same draft PR, after the
+                                independent review of head 2ea714c; does not replace the orders
+                                above; no merge authority)
+Third Correction Order Ref.   = AQLORA-R3-PR29-CORRECTION-3 (Owner, 2027-01-02, Asia/Dubai)
+                                (third bounded correction of this same draft PR: an explicit
+                                supplementary Owner mandate under ADR-0033 clause 11, after an
+                                author disclosure that the independent reviewer of head 45aa1ec
+                                did not have; reading record, batch tally and one referral for
+                                later contract authors only; does not replace the orders above;
+                                no waiver; no merge authority)
+Repository                    = sa4devops/local-rag-enterprise-specs
+PR                            = #29 (Draft)
+Source Branch                 = claude/hopeful-goldberg-6zp9ml
+Target Branch                 = main
+Base SHA                      = fd641ef8d78320f8f828ee8a964f234a8450afe8
+Predecessor Merge             = PR #28
+Commit Model                  = linear commits: part one, the ten-field rule, corrections to
+                                part one, cards 26-51, then this record;
+                                ordinary linear corrective commits allowed;
+                                no amend, rebase, squash or force-push
+Permitted Scope               = Part one:
+                                ui/UI_SCREEN_INVENTORY.md    (header; table B notes of four rows)
+                                ui/UI_SCREEN_BEHAVIOR_CARDS.md (header; card 11, tab places only)
+                                ui/UI_PROGRESSIVE_DISCLOSURE.md (header; section 5.5, builder line)
+                                contracts/screens/admin.record_types.md
+                                                             (affected places; stays Candidate)
+                                decisions/open-decisions.md  (header; dated referral lines;
+                                                              section OD-R3-SIBLINGS-1)
+                                Part two:
+                                ui/UI_SCREEN_BEHAVIOR_CARDS.md (header; reading rules; cards 1 and 8;
+                                                              cards 26-51)
+                                decisions/open-decisions.md  (header; dated referral lines;
+                                                              section OD-R3-CARDS-1)
+                                Both parts:
+                                handoff/handoff.md           (resume pointer; entry H-0047)
+                                INDEX.md                     (header; affected rows)
+                                No new file
+Author Roles                  = Specification Architect and Execution Agent: the authoring session,
+                                by delegation; it does not review or merge this batch
+Required Review Actor         = Independent reviewer/session that did not author this
+                                batch and did not push commits to this branch
+Required Review Result        = APPROVE on the final head, compared against main
+Authorized Execution Actor    = Owner-Authorized Independent Merge Agent
+                                (third session: not author and not reviewer),
+                                only after a later, separate Owner merge order
+Expected Technical Credential = GitHub token for account sa4devops used by the agent environment
+Credential Statement          = The technical account sa4devops is NOT evidence of manual Owner execution
+Merge Method                  = merge commit
+Gates                         = NOT ASSUMED PASSED — no software gates exist in this repository
+Mergeability At Record Time   = NOT AUTHORIZED — Draft; no independent approval of the final head; no Owner merge order
+Pending Merge SHA — assigned automatically by Git
+```
+
+**نصّ رسالة Merge Commit المتوقَّع — مثبَّتٌ حرفياً:**
+
+```text
+Merge PR #29 — R3 — Builder sibling boundaries and behavior cards 26–51
+
+Governance record: OD-R3-SIBLINGS-1 · OD-R3-CARDS-1 · H-0047
+Executed by Owner-Authorized Independent Merge Agent.
+Technical account sa4devops is not evidence of manual Owner execution.
+```
+
+قواعد المطابقة في `OD-R3-CARDS-1` (ي). والرأس النهائي لا يُثبَّت في أي ملف. وتفويض الدمج غير ممنوح بهذا الأمر.
+
+```text
+SELF_REVIEW_ONLY
+NOT_INDEPENDENT_REVIEW
+DOES_NOT_SATISFY_ADR-0033 §10(c)
+```
+
+**‏Δ 2027-01-02 — ملحق تصحيح أول داخل PR #29 نفسه — لا مدخل handoff جديد**
+
+- **السند:** أمر المالك `AQLORA-R3-PR29-CORRECTION-1`، ضمن `AQLORA-R3-SIBLINGS-AND-CARDS`. لا يحل محله ولا يمنح سلطة دمج. والسجل في `OD-R3-CARDS-1` (ك).
+- **الرأس السابق:** `c8483b11bb75e9d2424260181785c942d4482719`، ونتيجة المراجعة المستقلة عليه كما ينقلها الأمر `REQUEST CHANGES`: ست نتائج مانعة وخمس ملاحظات. ولم تُسجَّل على GitHub. والأساس بلا تغيير.
+- **ما تغيّر (خمسة ملفات):** البطاقات الجديدة المعنية وبطاقة 11 وقواعد القراءة · العقد في §3-هـ و§3-ز و§3-ح و§4 و§8 وحدها، ويبقى `0.4 Candidate` · `OD-R3-SIBLINGS-1` (ب) و(هـ) و(ز)، و`OD-R3-CARDS-1` مع ملحقه (ك)، وأسطر الإحالة في `OD-R3-MIGRATE-1` (`MIG-D2` و(ل-2)) وصف `[R3]` · هنا: سطر الاستئناف والسجل وهذا الملحق · `INDEX.md`. والجرد و`ui/UI_PROGRESSIVE_DISCLOSURE.md` بلا تغيير، وكذلك الإصدارات والأعداد: 24 صفاً مفتوحاً في §7-أ، و51 بطاقة، و5 `Candidate`، و0 `Approved`.
+- **ما يلزم الوكيل التالي معرفته:**
+  1. **رابطا الشقيقتين:** الإذن، ثم المعرّف الثابت، ثم صون التعديلات. ونمط واحد لكل رابط، والجدول في العقد §3-ح. وإن زال رابط مركَّز فالتركيز إلى `active_tab`.
+  2. **التأكيد غير الاعتماد غير التنفيذ.** والبطاقات 35 و37 و38 و41 لا تثبّت نموذجاً لقرار معلّق.
+  3. **الوصول لا يُستنتج** من دور ولا من «المستفيد» ولا من إذن شاشة أخرى. والمفتوح: `CRD-G18` و`CRD-G19` و`CRD-G21`. واعتماد فعل يحمل `CRD-G1` غير منفي بسكوت بطاقته.
+  4. **`CRD-T01`** يجمع 27 عنصراً: `CRD-G1`..`CRD-G23` و`SIB-G1`..`SIB-G4`. لكلٍّ مآله ودليله في (ك-4)، وعنصر واحد بلا مآل يمنع عدّه مستوفى. **وعند التحضير لأمر التأليف** تُعرض `CRD-G1` و`CRD-G2` و`SIB-G1` و`SIB-G2` مع `MIG-D2` و`MIG-D3`. وموعد الحسم في الأصول.
+  5. **`CRD-T02`** بندان: جمهور `ops.status`، والإحالات الثلاث بأرقام الأسطر (`RV22-03`).
+  6. **الحصيلة:** لقطة `11 = 9 + 2 + 0` باقية تاريخاً. والعدّ المصحّح `24 = 21 + 3 + 0` في (ك-6)، وهو لقطة كذلك. والحصيلة الحالية في `OD-R3-CARDS-1` (ن-5).
+- **واقعة مسجَّلة:** بحث المؤلف والقارئ المساعد في `ui/UI_STITCH_PROMPTS_BY_PHASE.md` و`ui/UI_STITCH_REFINED_PROMPTS.md`، وهما تاريخيان، بلا تكليف صريح، أثناء الدفعة الأولى. التوقيت وما دخل منهما وأثر إزالته في (ك-5). والتسجيل ليس امتثالاً، ولا يُفترض إعفاء من SA. **وعلى من يبحث في `ui/`:** استثنهما مع سجلَّي المراجعة التاريخيين قبل البحث، لا بعده، وفي تكليف أي قارئ مساعد.
+- **يُعرض على المراجع المستقل:** ما في (ك-7)، واختبار الأشخاص الثلاثة (ك-2)، وتصنيف النتائج `COMPLETE` عملَ منفّذ مع بقائها بلا إغلاق حتى يصدر حكمه.
+- **tests:** فحوص نصية خارج المستودع على الفرق عن الرأس السابق وعن `main`، وأوامرها وبصماتها في تقرير التنفيذ. ولا CI هنا، ولا يُحسب غيابه اجتيازاً. ولا اختبار تشغيل.
+- **next step:** مراجعة مستقلة كاملة للرأس الجديد مقابل `main`، ثم أمر دمج منفصل من SA لوكيل ثالث
+- **الحالة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)` · Draft بلا Ready ولا موافقة ولا دمج · `R3` لم تُغلق
+
+**‏Δ 2027-01-02 — ملحق تصحيح ثانٍ داخل PR #29 نفسه — لا مدخل handoff جديد**
+
+- **السند:** أمر المالك `AQLORA-R3-PR29-CORRECTION-2`، ضمن `AQLORA-R3-SIBLINGS-AND-CARDS`. لا يحل محل ما قبله ولا يمنح سلطة دمج. والسجل في `OD-R3-CARDS-1` (م).
+- **الرأس السابق:** `2ea714c28107452e626d7dc66bdb08ad6b217848`، ونتيجة المراجعة المستقلة الثانية عليه كما ينقلها الأمر `REQUEST CHANGES`: بقي مانعان، `R2-1` من `F1` و`R2-2` من `F3`. واجتازت `F2` و`F4` و`F5` و`F6` والملاحظات الخمس على ذلك الرأس. ولم تُسجَّل على GitHub. والأساس بلا تغيير.
+- **ما تغيّر (أربعة ملفات):** البطاقات 34 و36 و37 و38 و41 و49 وترويستها · `OD-R3-CARDS-1`: الملحق (م) وعلامات في (ب)-6 و(د) و(ز) و(ح)-4 و(ك-1) و(ك-2) و(ك-3) و(ك-6) و(ك-7) وسجل ما قبل الدمج، وإحالتا الدفعة في `OD-R3-MIGRATE-1` (ل-2) وصف `[R3]` · هنا: سطر الاستئناف والسجل وهذا الملحق وعلامتان في المدخل · `INDEX.md`. والعقد والجرد و`ui/UI_PROGRESSIVE_DISCLOSURE.md` والإصدارات بلا تغيير.
+- **ما يلزم الوكيل التالي معرفته:**
+  1. **بطاقة 41:** شارة «يتطلب اعتماداً في الإنتاج» على `migration.approve` قبل النقر متى عُرض ضابطه، ومنه المقفل أمام المقترِح. ومن لا يحق له رؤية الفعل لا يصله ضابطه ولا شارته. ولم يُحسم بها `CRD-G9` ولا `CRD-G14` ولا `CRD-G23`.
+  2. **الفراغ في 34 و36 و37 و38 و49:** قراءة سليمة مكتملة لما أُذن بعرضه، بلا عناصر للعرض، ولا يُقال إن المصدر خالٍ ولا إن خارج النطاق عناصر. وفشل الجلب خطأ، ومثله نقص مُثبَت في بيانات واجبة ضمن النتيجة المأذونة، لا يُستنتج من عدد الظاهر وحده. ورفض الوصول `S7`. **واشتراط إعلان من الخادم عن حال المصدر اشتقاق متجاوز لا يُنقل إلى عقد.** والحكم في (م-2).
+  3. **49:** البروفايل النشط الغائب عن نتيجة تتطلبه خطأ. والفراغ لقائمة الأعلام وحدها.
+  4. **عند إعداد كل عقد** تُستدعى صفوف (ك-4) التي تخصه مع رموز بطاقته. و`CRD-G13` عند أول عقد من `reports.list` و`reports.review`، وإن خلت بطاقة 21 من رمزه. ومؤلف عقد `notif.center` يقرأ (ك-7)-3 ليفصل إذن `notif.use` عن ملكية الصفوف.
+  5. **50:** حامل `ops.view` خارج دورَي Ops وSuperAdmin يُمنع (`P8` §14).
+  6. **الحصيلة عند هذا التصحيح:** `53 = 24 + 29 + 0` بنداً بنداً، والمنقول 29 بنداً في وعاءين (م-5). واللقطتان السابقتان تاريخ، وهذه لقطة كذلك. والحصيلة الحالية في `OD-R3-CARDS-1` (ن-5).
+- **يُعرض على المراجع المستقل:** ما في (م-6)، ومصفوفتا المشاهد في (م-1) و(م-2) و(م-3).
+- **tests:** فحوص نصية خارج المستودع على الفرق عن الرأس السابق وعن `main`، وأوامرها وبصماتها في تقرير التنفيذ. ولا CI هنا، ولا يُحسب غيابه اجتيازاً. ولا اختبار تشغيل.
+- **next step:** مراجعة مستقلة كاملة للرأس الجديد مقابل `main`، ثم أمر دمج منفصل من SA لوكيل ثالث
+- **الحالة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)` · Draft بلا Ready ولا موافقة ولا دمج · `R3` لم تُغلق
+
+**‏Δ 2027-01-02 — ملحق تصحيح ثالث داخل PR #29 نفسه — لا مدخل handoff جديد**
+
+- **السند:** أمر المالك `AQLORA-R3-PR29-CORRECTION-3`، وهو تفويض تكميلي صريح وفق `ADR-0033` بند 11 بعد إفادة من المؤلف. لا يحل محل ما قبله، ولا يُعفي من مخالفة، ولا يمنح سلطة مراجعة ولا دمج. والسجل في `OD-R3-CARDS-1` (ن).
+- **رأس البداية:** `45aa1ec40acbea308a00d73ce29b1842073e6eee`. وحكم المراجعة المستقلة الثالثة على نصه وحده، كما ينقله الأمر، `APPROVE`، قبل أن يصل المراجعَ استدراك المؤلف. ولم يُسجَّل على GitHub، ولا ينتقل إلى رأس لاحق. والأساس بلا تغيير.
+- **ما تغيّر (ثلاثة ملفات):** `OD-R3-SIBLINGS-1` (د): تصويب عبارة القراءة · `OD-R3-CARDS-1`: الملحق (ن)، وإحالة في (ح)-4، وعلامات في (ز) و(ك-6) و(م-5)، وسجل ما قبل الدمج · ترويسة `decisions/open-decisions.md` · هنا: سطر الاستئناف والسجل وهذا الملحق وعلامتان في الملحقين السابقين · `INDEX.md`: صفّا الملفين. والبطاقات والعقد والجرد و`ui/UI_PROGRESSIVE_DISCLOSURE.md` والإصدارات بلا تغيير.
+- **ما يلزم الوكيل التالي معرفته:**
+  1. **لم تكتمل القراءة المطلوبة قبل أول تعديل** في دورات الأمر 02 والتصحيحين الأول والثاني. ما نقص في كلٍّ منها ومتى ظهر وأثره في (ن-1)..(ن-3). والعبارة السابقة في `OD-R3-SIBLINGS-1` (د) كانت غير صحيحة وصُوّبت. ولا يجعل الاستدراك ولا التسجيل ذلك امتثالاً، ولا يُفترض إعفاء من SA.
+  2. **انحراف ترتيب القراءة في المراجعة الثالثة** مسجَّل منفصلاً في (ن-4) بنقل SA وحده.
+  3. **حدّ الدليل:** سجل أوامر المؤلف يثبت ما عُرض ومتى، لا الفهم. ولا يثبت المستودع وقت قراءة. والقاعدة كما في البند 6 من ملحق التصحيح الخامس في `H-0045`.
+  4. **الأثر:** لم يظهر تعارض يمسّ سلوكاً أو قرار مالك.
+  5. **الحصيلة:** `58 = 29 + 29 + 0`، وموضعها الحالي الوحيد `OD-R3-CARDS-1` (ن-5). و11 و24 و53 لقطات تاريخية.
+  6. **مؤلف عقود القوائم** 34 و36 و37 و38 و49 يبدأ من `OD-R3-CARDS-1` (ح)-4.
+- **يُعرض على المراجع المستقل:** ما في (ن-6)، وتصنيف الوقائع الأربع `COMPLETE` لتسجيلها مع بقاء المخالفات مكتوبة فيها.
+- **tests:** فحوص نصية خارج المستودع على الفرق عن رأس البداية وعن `main`، وأوامرها وبصماتها في تقرير التنفيذ. ولا CI هنا، ولا يُحسب غيابه اجتيازاً. ولا اختبار تشغيل.
 - **next step:** مراجعة مستقلة كاملة للرأس الجديد مقابل `main`، ثم أمر دمج منفصل من SA لوكيل ثالث
 - **الحالة:** `SELF_REVIEW_ONLY` · `NOT_INDEPENDENT_REVIEW` · `DOES_NOT_SATISFY_ADR-0033 §10(c)` · Draft بلا Ready ولا موافقة ولا دمج · `R3` لم تُغلق
